@@ -1,0 +1,75 @@
+{
+  "even_checked_up_to_2m": 40,
+  "first_even_ratios": [
+    {
+      "coeff_over_sin": "1/32",
+      "m": 1
+    },
+    {
+      "coeff_over_sin": "21/2048",
+      "m": 2
+    },
+    {
+      "coeff_over_sin": "357/65536",
+      "m": 3
+    },
+    {
+      "coeff_over_sin": "29325/8388608",
+      "m": 4
+    },
+    {
+      "coeff_over_sin": "666655/268435456",
+      "m": 5
+    },
+    {
+      "coeff_over_sin": "32302465/17179869184",
+      "m": 6
+    },
+    {
+      "coeff_over_sin": "817500845/549755813888",
+      "m": 7
+    },
+    {
+      "coeff_over_sin": "170857676605/140737488355328",
+      "m": 8
+    }
+  ],
+  "first_odd_ratios": [
+    {
+      "coeff_over_cos": "1/4",
+      "m": 0
+    },
+    {
+      "coeff_over_cos": "5/128",
+      "m": 1
+    },
+    {
+      "coeff_over_cos": "143/8192",
+      "m": 2
+    },
+    {
+      "coeff_over_cos": "2717/262144",
+      "m": 3
+    },
+    {
+      "coeff_over_cos": "236379/33554432",
+      "m": 4
+    },
+    {
+      "coeff_over_cos": "5565651/1073741824",
+      "m": 5
+    },
+    {
+      "coeff_over_cos": "276141915/68719476736",
+      "m": 6
+    },
+    {
+      "coeff_over_cos": "7108681869/2199023255552",
+      "m": 7
+    }
+  ],
+  "id": "C01",
+  "odd_checked_up_to_2m_plus_1": 39,
+  "theorem": "Theorem 1(a)-(b): Euler-Schoenberg sphere negative-type positivity (alpha = 1/4)",
+  "verified": true
+}

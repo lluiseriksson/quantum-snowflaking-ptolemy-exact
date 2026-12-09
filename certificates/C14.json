@@ -1,0 +1,11 @@
+{
+  "div_ops": 0,
+  "float_calls": 0,
+  "float_literals": 0,
+  "id": "C14",
+  "limit_denom_calls": 0,
+  "pow_ops": 0,
+  "script_sha256": "6a5713b948d4193f47714517af030a01aca562887fa52b0366f103543123038e",
+  "theorem": "AST Purity Self-Audit",
+  "verified": true
+}

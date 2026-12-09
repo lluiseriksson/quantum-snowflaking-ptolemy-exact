@@ -1,0 +1,12 @@
+{
+  "a2_over_b2_rational_factor": "5632/3315",
+  "id": "C05",
+  "lhs_2_times_5632_pow4": 2012243717783552,
+  "margin": 80034660173552,
+  "ramanujan_diff_poly": [
+    "420"
+  ],
+  "rhs_16_times_3315_pow4": 1932209057610000,
+  "theorem": "Theorem 2(2): RP^2 Ramanujan +420 induction and exact A_2/B_2 > 2 certification",
+  "verified": true
+}

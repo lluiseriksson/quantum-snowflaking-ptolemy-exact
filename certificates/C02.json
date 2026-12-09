@@ -1,0 +1,44 @@
+{
+  "checked_l_range": [
+    1,
+    50
+  ],
+  "id": "C02",
+  "identity": "1/(l^2 - 1/16) - 1/((l+2)^2 - 1/16) = 1024*(l+1)/((16*l^2 - 1)*(16*(l+2)^2 - 1))",
+  "samples": [
+    {
+      "l": 1,
+      "rational_gap": "2048/2145"
+    },
+    {
+      "l": 2,
+      "rational_gap": "1024/5355"
+    },
+    {
+      "l": 3,
+      "rational_gap": "4096/57057"
+    },
+    {
+      "l": 4,
+      "rational_gap": "1024/29325"
+    },
+    {
+      "l": 5,
+      "rational_gap": "2048/104139"
+    },
+    {
+      "l": 6,
+      "rational_gap": "7168/588225"
+    },
+    {
+      "l": 7,
+      "rational_gap": "8192/1013985"
+    },
+    {
+      "l": 8,
+      "rational_gap": "1024/181753"
+    }
+  ],
+  "theorem": "Theorem 1(c): S^3 Chebyshev-Gegenbauer closed-form negative modes",
+  "verified": true
+}

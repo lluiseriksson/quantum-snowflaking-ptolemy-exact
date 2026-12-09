@@ -1,0 +1,11 @@
+{
+  "checked_k_range": [
+    1,
+    12
+  ],
+  "cp2_sqrt_diff_formula": "(1/2)(b_k - b_{k+1})/s = (-1)^k * 4*(k+1)/((2k-1)(2k+1)(2k+3)(2k+5))",
+  "id": "C03",
+  "sqrt_integral_formula": "int_0^1 sqrt(x) P_k(2x-1) dx = 2*(-1)^(k-1)/((2k-1)(2k+1)(2k+3))",
+  "theorem": "Theorem 2(1): Exact CP^2 Jacobi-to-Legendre reduction & rational sqrt(x) mode formula",
+  "verified": true
+}

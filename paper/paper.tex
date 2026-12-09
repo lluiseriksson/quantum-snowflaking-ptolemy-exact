@@ -1,0 +1,645 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{openproblem}[theorem]{Open Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\OO}{\mathbb{O}}
+\newcommand{\Dens}{\mathcal{D}}
+\newcommand{\BW}{\mathrm{BW}}
+\newcommand{\JSD}{\mathrm{JSD}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\dsin}{d_{\mathrm{sin}}}
+\newcommand{\sym}{\mathrm{sym}}
+\newcommand{\Msa}{M_3^{\mathrm{sa},0}}
+
+\title{\textbf{Exact Snowflaking Phase Transitions, Euler--Schoenberg Sphere Embeddability, and Ptolemaic Geometry of Quantum State Spaces}}
+\author{Llu\'is Eriksson\\[4pt]\small Independent Researcher, Eriksson Frontier Lab}
+\date{December 9, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We determine the exact Schoenberg snowflaking exponents and sharp Ptolemaic constants for the Bures--Wasserstein metric $d_\BW$, the trace distance $d_1$, and the sine-fidelity (purified) distance $\dsin$ across finite-dimensional quantum state spaces $\Dens_d(\F)$ and all compact rank-one projective manifolds $\F P^{d-1}$ ($\F \in \{\R, \C, \HH, \OO\}$). All proofs are completely self-contained.
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{Universal Euler--Schoenberg Sphere Embeddability \& Mixed Bloch Balls.} Using the Euler power series of $\sin(\alpha\arccos t)$, we prove that $\sin(\alpha\theta)$ is of negative type on the unit sphere $S^{\mathcal{H}}$ of any Hilbert space for all $\alpha \in (0,1]$ (giving a metric Hilbertian embedding of $\sqrt{\sin(\alpha\theta)}$ for $\alpha \in (0,1)$ and a semimetric embedding at $\alpha = 1$). Via the purification isometry $\Dens_2(\F) \hookrightarrow S^{\beta+1}_+$ ($\beta = \dim_\R \F \in \{1,2,4\}$, justified for $\HH$ by $\mathrm{Sp}(2)$ reduction to $\Dens_2(\R)$) and an independent closed-form $S^3$ Chebyshev--Gegenbauer expansion, we prove $p_*(\Dens_2(\F), d_\BW) = p_*(S^n, 2\sin(\theta/4)) = 1$ for all $1 \le n \le \infty$.
+\item \emph{Unified Snowflaking Phase Transition on Rank-One Projective Spaces.} We establish the exact universal law
+\[
+p_*(\F P^{d-1}, d_\BW) = \max\!\left(0,\; 1 - \frac{\beta(d-2)}{2}\right), \qquad \beta = \dim_\R \F \in \{1,2,4,8\},
+\]
+for all $d \ge 2$ ($d = 2, 3$ for $\OO$). The universal upper bound follows from a single unified Rodrigues--Jacobi self-adjoint operator proof $\mathcal{L}_{\alpha,\gamma}^M$ quantifying the competition between the diagonal singularity $(1-x)^{p/2}$ ($-k^{-(\alpha+2+p)}$) and the orthogonality cusp $\sqrt{x}$ ($+(-1)^k k^{-(\gamma+3)}$). In particular, $p_*(\C P^{d-1}, d_\BW) = p_*(\Dens_d(\C), d_\BW) = 0$ for all $d \ge 3$ (refuting $\Theta(1/\sqrt{d})$ scaling), $p_*(\OO P^2, d_\BW) = 0$, $p_*(\R P^{d-1}, d_\BW) = 0$ for all $d \ge 4$, while $\R P^2$ attains the unique fractional critical exponent $p_*(\R P^2, d_\BW) = \tfrac{1}{2}$ (proved for all $k \ge 1$ via triple-cancellation double integration by parts, a Ramanujan $+420$ cubic induction, and a degree-$8$ Cauchy--Schwarz polynomial certificate).
+\item \emph{Trace-Distance Ptolemaic Rigidity \& Parallelogram Separation.} We prove the complete trace-distance Ptolemaic ladder $\Pi(\Dens_d(\C), d_1) = \Pi(\Delta_{d-1}, d_1) \in \{1, \tfrac{4}{3}, 2\}$ for $d=2, 3, \ge 4$: quantum coherence cannot raise $\Pi(\Dens_3, d_1)$ above $\tfrac{4}{3}$, via $d_1(\rho,\sigma) = \|\rho-\sigma\|_\op$ on $\Msa(\C)$ and sharp Frobenius distortion $\tfrac{3}{2}\|X\|_\op^2 \le \|X\|_F^2 \le 2\|X\|_\op^2$. On affine parallelograms ($\Pi_\sym$), however, coherence produces a strict separation $\Pi_\sym(\Delta_2, d_1) = \tfrac{5}{4} < \tfrac{4}{3} = \Pi_\sym(\Dens_3(\R), d_1)$.
+\item \emph{Pure Sine-Ptolemy Inequality \& Exact Bures--Wasserstein Ptolemaic Constants.} We prove a triangle-inequality-free algebraic inequality showing that $g(x)g(y) \le g(a)g(b)+g(c)g(e)$ ($g(t)=t\sqrt{1-t^2/4}$) on $[0,\sqrt{2}]$ implies $xy \le (1+\frac{1}{\sqrt{2}})(ab+ce)$. This immediately yields $\Pi(\F P^{d-1}, d_\BW) = \Pi(\Dens_2(\F), d_\BW) = \Pi(S^n, 2\sin(\theta/4)) = 1 + \frac{1}{\sqrt{2}}$ for all $d \ge 2$ and $1 \le n \le \infty$, together with the same sharp ceiling for all orthogonal-support pairs in $\Dens_d(\C)$.
+\item \emph{Ancilla Tangent-Cone Collapse of $\dsin$.} While $\dsin(\rho,\sigma) = \sqrt{1 - F(\rho,\sigma)^2}$ is strictly Euclidean ($p_*=2$, $\Pi=1$) on $\C P^{d-1}$, $\Delta_{d-1}$, and $\Dens_2(\C)$, the rescaled ancilla limit
+$t^{-1/2}\dsin((1-t)|0\rangle\langle 0|\oplus t\rho,\, (1-t)|0\rangle\langle 0|\oplus t\sigma) \to d_\BW(\rho,\sigma)$
+embeds $(\Dens_{d-1}, d_\BW)$ into the tangent cone of $(\Dens_d, \dsin)$, causing a discontinuous jump $\Pi(\Dens_d, \dsin) \ge 1 + \frac{1}{\sqrt{2}}$ ($d \ge 3$) and total snowflaking collapse $p_*(\Dens_d(\C), \dsin) = 0$ ($d \ge 4$).
+\end{enumerate}
+All finite algebraic, polynomial, and integer-power cores are independently certified by $38/38$ zero-import Lean~4.36.0 theorems (\texttt{0 sorryAx}, \texttt{0 Classical.choice}, \texttt{0 native\_decide}), $14/14$ AST-pure exact-$\Q$ JSON certificates, and $29/29$ adversarial \texttt{pytest -W error} checks.
+\end{abstract}
+
+\section{Introduction and Summary of Main Results}\label{sec:intro}
+
+Determining when canonical metrics on quantum state spaces admit isometric embeddings into Hilbert space---and quantifying their failure when they do not---is a classic problem connecting Schoenberg's theory of negative-type kernels~\cite{Schoenberg1938,Schoenberg1942,Gangolli1967}, Blumenthal--Schoenberg Ptolemaic geometry~\cite{Schoenberg1952Ptolemy}, quantum optimal transport~\cite{Bures1969,Uhlmann1976,BhatiaJainLim2019}, and quantum information geometry~\cite{Rastegin2002,GilchristLangfordNielsen2005,BrietHarremoes2009,BengtssonZyczkowski2017,Virosztek2021}. Beyond its intrinsic geometric interest, whether a fractional power $d^p$ of a quantum metric is of negative type governs the positive definiteness of Gaussian-type quantum kernels $\exp(-\gamma\, d(\rho,\sigma)^p)$ on density matrices, while the Ptolemaic constant measures the sharp four-point obstruction to Hilbertian structure.
+
+Let $\Dens_d(\F)$ denote the convex set of trace-one positive semidefinite $d\times d$ matrices over $\F \in \{\R, \C, \HH\}$ ($\beta := \dim_\R \F \in \{1, 2, 4\}$), $\Delta_{d-1} \subset \Dens_d(\F)$ the classical probability simplex of diagonal states, and $\F P^{d-1}$ the compact rank-one projective manifold of pure states (including the octonionic projective line $\OO P^1 \cong S^8$ and Cayley plane $\OO P^2$ for $\beta = 8$, $d \in \{2, 3\}$). We study three fundamental metrics on $\Dens_d(\F)$:
+\begin{align}
+d_1(\rho,\sigma) &:= \frac{1}{2}\|\rho - \sigma\|_1, \label{eq:def-d1}\\
+d_\BW(\rho,\sigma) &:= \sqrt{2 - 2\,F(\rho,\sigma)}, \qquad F(\rho,\sigma) := \tr\big((\rho^{1/2}\sigma\rho^{1/2})^{1/2}\big), \label{eq:def-bw}\\
+\dsin(\rho,\sigma) &:= \sqrt{1 - F(\rho,\sigma)^2}, \label{eq:def-dsin}
+\end{align}
+namely the trace distance $d_1$, the Bures--Wasserstein (or Bures) metric $d_\BW$~\cite{Bures1969,Uhlmann1976,BhatiaJainLim2019}, and the sine-fidelity (or purified) distance $\dsin$~\cite{Rastegin2002,GilchristLangfordNielsen2005}. Throughout, $d_\BW$ and $\dsin$ satisfy the exact functional relation
+\begin{equation}\label{eq:bw-dsin-link}
+\dsin(\rho,\sigma) = d_\BW(\rho,\sigma)\sqrt{1 - \frac{d_\BW(\rho,\sigma)^2}{4}}, \qquad d_\BW(\rho,\sigma) \in [0,\sqrt{2}].
+\end{equation}
+
+We investigate two sharp quantitative invariants of a metric space $(X, d)$:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+\item \textbf{Schoenberg snowflaking exponent $p_*(X, d)$:} A symmetric kernel $K : X \times X \to [0,\infty)$ vanishing on the diagonal is of \emph{negative type} if $\sum_{i,j=1}^n c_i c_j\, K(x_i, x_j) \le 0$ for all finite subsets $\{x_i\}\subset X$ and $c \in \R^n$ with $\sum_i c_i = 0$. By Schoenberg's theorem~\cite{Schoenberg1938}, $d^p$ is of negative type on $X$ if and only if $(X, d^{p/2})$ embeds isometrically into a Hilbert space, and if $d^p$ is of negative type then so is $d^q$ for every $0 < q < p$. This defines the critical snowflaking exponent
+\[
+p_*(X, d) := \sup\big\{p \ge 0 : d^p \text{ is of negative type on } X\big\} \in [0, 2].
+\]
+\item \textbf{Ptolemaic constant $\Pi(X, d)$ and parallelogram constant $\Pi_\sym(X, d)$:} By Schoenberg's characterization of inner-product spaces~\cite{Schoenberg1952Ptolemy}, a normed space is Hilbertian if and only if it satisfies Ptolemy's inequality $\Pi(X,d) = 1$, where
+\begin{equation}\label{eq:def-ptolemy}
+\Pi(X, d) := \sup_{\substack{x_1,x_2,x_3,x_4 \in X\\ \text{den}>0}} \frac{d(x_1,x_2)\,d(x_3,x_4)}{d(x_1,x_3)\,d(x_2,x_4) + d(x_1,x_4)\,d(x_2,x_3)} \in [1, 2].
+\end{equation}
+On any convex state space $X \subset \Dens_d(\F)$, we also define the \emph{symmetric parallelogram Ptolemaic constant} $\Pi_\sym(X, d)$ by restricting~\eqref{eq:def-ptolemy} to affine parallelograms $x_1 + x_2 = x_3 + x_4$ (equivalently $x_{1,2} = \rho_0 \pm A$, $x_{3,4} = \rho_0 \pm B$). For a normed space $(V,\|\cdot\|)$, $\Pi_\sym(V,\|\cdot\|) = \sup_{A,B\ne 0} \frac{4\|A\|\|B\|}{\|A+B\|^2+\|A-B\|^2} \le \Pi(V,\|\cdot\|)$ is a sharp inverse-parallelogram measure of non-Hilbertianity.
+\end{enumerate}
+
+Despite extensive work on the Riemannian, Fisher--Rao, and optimal-transport geometry of $\Dens_d(\F)$~\cite{BhatiaJainLim2019,BengtssonZyczkowski2017} and on Hilbertian embeddings of quantum divergences~\cite{BrietHarremoes2009,Virosztek2021,Eriksson2026QMetrics}, the exact snowflaking thresholds $p_*$ and sharp Ptolemaic constants $\Pi, \Pi_\sym$ of the three foundational quantum metrics $(d_\BW, d_1, \dsin)$ have remained largely unknown beyond low-dimensional pure-state cases. For instance, while classical Schoenberg theory gives $p_*(S^1, d_\BW) = 1$ and $d_1$ is Euclidean on the qubit Bloch ball $\Dens_2(\C)$, it has been unknown (i) whether $d_\BW^1$ remains of negative type on mixed qubit states $\Dens_2(\F)$ and arbitrary Hilbert spheres $S^n$, (ii) how $p_*(\F P^{d-1}, d_\BW)$ behaves for $d \ge 3$ across the division algebras $\R,\C,\HH,\OO$ (in particular, whether $p_*(\C P^{d-1}, d_\BW)$ decays smoothly with $d$ or collapses identically to $0$), (iii) what the sharp Ptolemaic constants of $d_1$ and $d_\BW$ are on qutrits and general projective manifolds, and (iv) whether the purified distance $\dsin$---which is strictly Euclidean on pure states $\C P^{d-1}$, classical simplices $\Delta_{d-1}$, and mixed qubits $\Dens_2(\C)$---retains Hilbertian embeddability on mixed states in $d \ge 3$. In this paper we give completely self-contained answers to all four questions across $\R, \C, \HH, \OO$, uncovering both a sharp dimensional phase transition for $d_\BW$ and a discontinuous ancilla tangent-cone collapse for $\dsin$. Table~\ref{tab:summary} summarizes the exact invariants proved in Theorems~\ref{thm:euler-schoenberg}--\ref{thm:dsin-collapse}.
+
+\begin{table}[t]
+\centering
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Space \& Metric} & \textbf{Previous Knowledge} & \textbf{This Paper (Exact)} & \textbf{Result} \\
+\midrule
+$(\Dens_2(\F), d_\BW)$ & known on pure $S^1, S^2$ & $p_* = 1$ ($\F\in\{\R,\C,\HH\}$) & Thm.~\ref{thm:euler-schoenberg} \\
+$(S^n, 2\sin(\theta/4))$ & $p_* = 1$ ($n=1,2$) & $p_* = 1$ ($\forall\, 1 \le n \le \infty$) & Thm.~\ref{thm:euler-schoenberg} \\
+$(\C P^{d-1}, d_\BW)$, $(\Dens_d(\C), d_\BW)$ & $p_* \le 2/\sqrt{d}$~\cite{Eriksson2026QMetrics} & $p_* = 0$ ($\forall\, d \ge 3$) & Thm.~\ref{thm:phase-transition}(1) \\
+$(\R P^2, d_\BW)$ & unknown & $p_* = \tfrac{1}{2}$ (attained!) & Thm.~\ref{thm:phase-transition}(2) \\
+$(\R P^{d-1}, d_\BW)$ ($d \ge 4$) & unknown & $p_* = 0$ ($\forall\, d \ge 4$) & Thm.~\ref{thm:phase-transition}(3) \\
+$(\HH P^{d-1}, d_\BW)$, $(\OO P^2, d_\BW)$ & unknown & $p_* = 1$ ($d=2$), $0$ ($d \ge 3$) & Thm.~\ref{thm:phase-transition}(4) \\
+\midrule
+$(\Delta_2, d_1)$ & $\Pi \in [\tfrac{4}{3}, 2]$ & $\Pi = \tfrac{4}{3}$, $\Pi_\sym = \tfrac{5}{4}$ & Thm.~\ref{thm:trace-ptolemy} \\
+$(\Dens_3(\C), d_1)$ & $\Pi \in [\tfrac{4}{3}, 2]$ & $\Pi = \tfrac{4}{3}$, $\Pi_\sym = \tfrac{4}{3} > \tfrac{5}{4}$ & Thm.~\ref{thm:trace-ptolemy} \\
+$(\F P^{d-1}, d_\BW)$, $(\Dens_2(\F), d_\BW)$ & $\Pi \in [1 + \frac{1}{\sqrt{2}}, 2]$ & $\Pi = 1 + \frac{1}{\sqrt{2}}$ ($\forall\, d \ge 2$) & Thm.~\ref{thm:sine-ptolemy} \\
+$(S^n, 2\sin(\theta/4))$ & $\Pi \in [1 + \frac{1}{\sqrt{2}}, 2]$ & $\Pi = 1 + \frac{1}{\sqrt{2}}$ ($\forall\, 1 \le n \le \infty$) & Thm.~\ref{thm:sine-ptolemy} \\
+\midrule
+$(\Dens_2(\C), \dsin)$, $(\C P^{d-1}, \dsin)$ & Euclidean ($p_*=2$, $\Pi=1$) & Euclidean ($p_*=2$, $\Pi=1$) & Thm.~\ref{thm:dsin-collapse} \\
+$(\Dens_3(\C), \dsin)$ & unknown & $\Pi \ge 1 + \frac{1}{\sqrt{2}}$, $p_* \le 1$ & Thm.~\ref{thm:dsin-collapse} \\
+$(\Dens_d(\C), \dsin)$ ($d \ge 4$) & unknown & $\Pi \ge 1 + \frac{1}{\sqrt{2}}$, $p_* = 0$ & Thm.~\ref{thm:dsin-collapse} \\
+\bottomrule
+\end{tabular}
+\caption{Summary of exact Schoenberg snowflaking exponents $p_*$ and Ptolemaic constants $\Pi, \Pi_\sym$ established in Theorems~\ref{thm:euler-schoenberg}--\ref{thm:dsin-collapse}.}
+\label{tab:summary}
+\end{table}
+
+\section{Universal Euler--Schoenberg Sphere Embeddability and Mixed Bloch Balls}\label{sec:euler-schoenberg}
+
+We first establish the negative-type property of $\sin(\alpha\theta)$ on arbitrary Hilbert spheres and deduce the exact snowflaking exponent of $d_\BW$ on all mixed $2\times 2$ state balls $\Dens_2(\F)$.
+
+\begin{theorem}[Universal Euler--Schoenberg Sphere Theorem \& Mixed Bloch Ball Exactness]\label{thm:euler-schoenberg}
+\leavevmode
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2em]
+\item \emph{(Universal $S^\infty$ Negative Type of $\sin(\alpha\theta)$.)} Let $S^{\mathcal{H}}$ be the unit sphere of an arbitrary (finite- or infinite-dimensional) real Hilbert space $\mathcal{H}$, with geodesic distance $\theta(x,y) := \arccos\langle x,y\rangle \in [0,\pi]$. For every $\alpha \in (0, 1]$, the kernel $K_\alpha(x,y) := \sin(\alpha\theta(x,y))$ is of negative type on $S^{\mathcal{H}}$. Consequently, $(S^{\mathcal{H}}, \sqrt{\sin(\alpha\theta)})$ embeds isometrically into a Hilbert space as a metric space for every $\alpha \in (0, 1)$, and as a semimetric space at $\alpha = 1$ (where antipodal points have $\sin\pi = 0$).
+\item \emph{(Exact Mixed Bloch Ball Exponent.)} For $\F \in \{\R, \C, \HH\}$ ($\beta = \dim_\R \F \in \{1,2,4\}$) and every $1 \le n \le \infty$,
+\[
+p_*(\Dens_2(\R), d_\BW) = p_*(\Dens_2(\C), d_\BW) = p_*(\Dens_2(\HH), d_\BW) = p_*(S^n, 2\sin(\theta/4)) = 1.
+\]
+\item \emph{(Closed-Form $S^3$ Chebyshev--Gegenbauer Modes.)} On $S^3 \supset \Dens_2(\C)$, the zonal spherical expansion of $d_\BW^1(\theta) = 2\sin(\theta/4)$ in Chebyshev polynomials of the second kind $U_\ell(\cos\theta) = \frac{\sin((\ell+1)\theta)}{\sin\theta}$ has strictly negative coefficients for every $\ell \ge 1$:
+\begin{equation}\label{eq:s3-modes}
+\begin{aligned}
+a_\ell^{(S^3)} &:= \frac{2}{\pi}\int_0^\pi 2\sin\!\left(\frac{\theta}{4}\right) U_\ell(\cos\theta)\,\sin^2\theta\,d\theta \\
+&= -\frac{1}{2\pi}\left(1 - (-1)^\ell\frac{\sqrt{2}}{2}\right)\!\left(\frac{1}{\ell^2 - \frac{1}{16}} - \frac{1}{(\ell+2)^2 - \frac{1}{16}}\right) < 0.
+\end{aligned}
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Proof of \textup{(1)}.} Write $t := \langle x, y\rangle = \cos\theta \in [-1, 1]$, so $\theta = \frac{\pi}{2} - \arcsin t$ with $\arcsin t \in [-\frac{\pi}{2}, \frac{\pi}{2}]$. Expanding by the angle-difference identity,
+\begin{equation}\label{eq:euler-split}
+\sin(\alpha\theta) = \sin\!\left(\frac{\alpha\pi}{2}\right)\cos(\alpha\arcsin t) - \cos\!\left(\frac{\alpha\pi}{2}\right)\sin(\alpha\arcsin t).
+\end{equation}
+On $(-1,1)$, the smooth functions $y_+(t) := \cos(\alpha\arcsin t)$ (even) and $y_-(t) := \sin(\alpha\arcsin t)$ (odd) both satisfy $(1 - t^2)y''(t) - t y'(t) + \alpha^2 y(t) = 0$ with $y_+(0) = 1$, $y_+'(0) = 0$ and $y_-(0) = 0$, $y_-'(0) = \alpha$. Substituting $y(t) = \sum_{n=0}^\infty \gamma_n t^n$ yields the exact recurrence $(n+2)(n+1)\gamma_{n+2} = (n^2 - \alpha^2)\gamma_n$ ($\forall\, n \ge 0$), hence for all $|t| < 1$:
+\begin{align}
+\cos(\alpha\arcsin t) &= 1 - \sum_{m=1}^\infty \frac{\alpha^2 \prod_{j=1}^{m-1}((2j)^2 - \alpha^2)}{(2m)!}\, t^{2m}, \label{eq:euler-even}\\
+\sin(\alpha\arcsin t) &= \alpha t + \sum_{m=1}^\infty \frac{\alpha \prod_{j=1}^{m}((2j-1)^2 - \alpha^2)}{(2m+1)!}\, t^{2m+1}. \label{eq:euler-odd}
+\end{align}
+For $\alpha \in (0, 1]$, we have $\sin(\frac{\alpha\pi}{2}) > 0$, $\cos(\frac{\alpha\pi}{2}) \ge 0$, $(2j)^2 - \alpha^2 > 0$ for every $j \ge 1$ (Lean~4 Theorems~1, 3), and $(2j-1)^2 - \alpha^2 \ge 0$ for every $j \ge 1$ with strict inequality for $\alpha < 1$ (Lean~4 Theorems~2, 4, \texttt{C01}). Substituting~\eqref{eq:euler-even}--\eqref{eq:euler-odd} into~\eqref{eq:euler-split} produces
+\begin{equation}\label{eq:schoenberg-series}
+\sin(\alpha\arccos t) = \sin\!\left(\frac{\alpha\pi}{2}\right) - \sum_{k=1}^\infty c_k(\alpha)\, t^k, \qquad c_k(\alpha) \ge 0 \quad (\forall\, k \ge 1).
+\end{equation}
+For fixed parity and every $k \ge 2$ with $c_k(\alpha) > 0$, the exact two-step ratio satisfies
+\[
+\frac{c_{k+2}(\alpha)}{c_k(\alpha)} = \frac{k^2 - \alpha^2}{(k+1)(k+2)} < \frac{k^2}{(k+1)(k+2)} < \left(\frac{k}{k+2}\right)^{3/2},
+\]
+since squaring $\frac{k^2}{(k+1)(k+2)} < (\frac{k}{k+2})^{3/2}$ reduces to $k(k+2) < (k+1)^2$, i.e.\ $k^2 + 2k < k^2 + 2k + 1$, which holds identically for all $k \ge 1$. Telescoping gives $c_k(\alpha) \le C(\alpha)\, k^{-3/2}$ for all $k \ge 1$, so $\sum_{k=1}^\infty c_k(\alpha) < \infty$. Hence~\eqref{eq:schoenberg-series} converges uniformly on $[-1,1]$ and agrees with the continuous left-hand side at $t = \pm 1$ by Abel's theorem. For any finite $\{x_1,\dots,x_N\} \subset S^{\mathcal{H}}$ and $w \in \R^N$ with $\sum_{i=1}^N w_i = 0$, the constant term vanishes and each Gram matrix $\langle x_i, x_j\rangle^k = \langle x_i^{\otimes k}, x_j^{\otimes k}\rangle_{\mathcal{H}^{\otimes k}}$ is positive semidefinite~\cite{Schoenberg1942}:
+\[
+\sum_{i,j=1}^N w_i w_j \sin(\alpha\theta(x_i,x_j)) = -\sum_{k=1}^\infty c_k(\alpha)\, \Big\|\sum_{i=1}^N w_i\, x_i^{\otimes k}\Big\|_{\mathcal{H}^{\otimes k}}^2 \le 0.
+\]
+Thus $K_\alpha$ is of negative type on $S^{\mathcal{H}}$. For $\alpha \in (0, 1)$, $\sin(\alpha\theta) > 0$ whenever $\theta \in (0, \pi]$, so $\sqrt{\sin(\alpha\theta)}$ is a bona fide metric (the triangle inequality follows from Schoenberg's Hilbertian embedding); at $\alpha = 1$, $\sin(\pi) = 0$ identifies antipodal pairs, yielding a semimetric isometric embedding.
+
+\emph{Proof of \textup{(2)}.} Every state $\rho_u \in \Dens_2(\F)$ ($\F \in \{\R, \C, \HH\}$) takes the Bloch-ball form
+\[
+\rho_u = \frac{1}{2}\begin{pmatrix} 1 + u_0 & u_\perp \\ \overline{u_\perp} & 1 - u_0 \end{pmatrix}, \qquad u = (u_0, u_\perp) \in B^{\beta+1} \subset \R \oplus \F \cong \R^{\beta+1},
+\]
+with real trace $\tr(\rho_u) = 1$ and positive semidefiniteness equivalent to $\|u\|^2 = u_0^2 + |u_\perp|^2 \le 1$. For $\F = \HH$, Uhlmann fidelity is defined canonically via the faithful $*$-algebra embedding $\chi : M_2(\HH) \hookrightarrow M_4(\C)$ replacing each quaternion entry $q = z_1 + z_2 j$ ($z_1, z_2 \in \C$) by $\begin{psmallmatrix} z_1 & z_2 \\ -\bar{z}_2 & \bar{z}_1 \end{psmallmatrix}$: $\chi(\rho_u) \in M_4(\C)$ is Hermitian positive semidefinite with doubled real spectrum $\{\frac{1\pm\|u\|}{2}\}$ and $\chi(U\rho U^*) = \chi(U)\chi(\rho)\chi(U)^*$ for every $U \in \mathrm{Sp}(2)$, so
+\[
+F_\HH(\rho_u, \rho_v) := \frac{1}{2}\tr_\C\!\Big(\big(\chi(\rho_u)^{1/2}\chi(\rho_v)\chi(\rho_u)^{1/2}\big)^{1/2}\Big)
+\]
+is manifestly $\mathrm{Sp}(2)$-invariant and agrees identically with $F(\rho_u,\rho_v)$ whenever $\rho_u, \rho_v \in \Dens_2(\R) \subset \Dens_2(\HH)$ (since $\chi(\rho) = \rho \otimes I_2$ for real matrices). Now observe that $\mathrm{U}(2,\F)$ acts on the traceless Hermitian space $\mathcal{V}_\F \cong \R^{\beta+1}$ (with inner product $\frac{1}{2}\operatorname{Re}\tr(XY) = \langle x, y\rangle$) by orthogonal transformations: for $\F = \HH$, conjugation by $\mathrm{Sp}(2)$ maps the unit sphere $S^4 \subset \R^5$ transitively (since any $\rho_u$ is diagonalizable by $U_1 \in \mathrm{Sp}(2)$ to $\operatorname{diag}(\frac{1+\|u\|}{2}, \frac{1-\|u\|}{2})$, sending $u \mapsto \|u\|e_0$), and the diagonal stabilizer $\mathrm{Sp}(1)\times\mathrm{Sp}(1)$ sends the off-diagonal quaternion $v_\perp \mapsto q_1 v_\perp \bar{q}_2$, which rotates $v_\perp$ onto the positive real axis $|v_\perp| \in \R_{\ge 0}$ (explicitly choosing $q_1 = \bar{v}_\perp / |v_\perp|$, $q_2 = 1$ when $v_\perp \ne 0$). The same two-step diagonalization works for $\F = \R, \C$. Hence, for any pair $\rho_u, \rho_v \in \Dens_2(\F)$, there exists $U \in \mathrm{U}(2, \F)$ such that $U\rho_u U^*, U\rho_v U^* \in \Dens_2(\R)$ with unchanged norms $\|u\|, \|v\|$ and inner product $\langle u, v\rangle$. By unitary invariance of fidelity and the $2\times 2$ real formula $F^2 = \tr(\rho\sigma) + 2\sqrt{\det\rho\det\sigma}$~\cite{Uhlmann1976,BengtssonZyczkowski2017}, we obtain uniformly for all $\F \in \{\R, \C, \HH\}$:
+\begin{align*}
+F(\rho_u, \rho_v) &= \sqrt{\tr\big((U\rho_u U^*)(U\rho_v U^*)\big) + 2\sqrt{\det(U\rho_u U^*)\det(U\rho_v U^*)}} \\
+&= \sqrt{\frac{1 + \langle u, v\rangle + \sqrt{1 - \|u\|^2}\sqrt{1 - \|v\|^2}}{2}}
+= \sqrt{\frac{1 + \langle \tilde{u}, \tilde{v}\rangle}{2}},
+\end{align*}
+where $\Phi(\rho_u) := \tilde{u} := (u, \sqrt{1 - \|u\|^2})$ maps $\Dens_2(\F)$ bijectively onto the closed upper hemisphere $S^{\beta+1}_+ \subset S^{\beta+1}$. Setting $\theta := \arccos\langle \tilde{u}, \tilde{v}\rangle \in [0,\pi]$ gives $F(\rho_u,\rho_v) = \cos(\theta/2)$ and
+\begin{equation}\label{eq:bloch-s3-isom}
+d_\BW(\rho_u, \rho_v) = \sqrt{2 - 2\cos(\theta/2)} = 2\sin\!\left(\frac{\theta}{4}\right).
+\end{equation}
+Applying part~\textup{(1)} with $\alpha = \frac{1}{4}$ shows that $d_\BW^1$ is of negative type on $S^n$ for all $1 \le n \le \infty$ and hence on $\Dens_2(\F) \cong S^{\beta+1}_+$, so $p_*(\Dens_2(\F), d_\BW) \ge 1$ and $p_*(S^n, 2\sin(\theta/4)) \ge 1$. Conversely, every $S^n$ ($n \ge 1$) and every $\Dens_2(\F)$ contains an isometric copy of the great circle $\R P^1 \cong S^1$, on which $p_*(\R P^1, d_\BW) \le 1$ is proved independently in Theorem~\ref{thm:phase-transition} below (Proposition~\ref{prop:unified-ub}). Thus equality holds throughout.
+
+\emph{Proof of \textup{(3)}.} For $\ell \ge 1$, $\sin\theta \sin((\ell+1)\theta) = \frac{1}{2}[\cos(\ell\theta) - \cos((\ell+2)\theta)]$. For any integer $k \ge 1$,
+\begin{align*}
+I(k) &:= \int_0^\pi \sin\!\left(\frac{\theta}{4}\right)\cos(k\theta)\,d\theta
+= \frac{1}{2}\left[\frac{1 - (-1)^k \frac{\sqrt{2}}{2}}{k + \frac{1}{4}} - \frac{1 - (-1)^k \frac{\sqrt{2}}{2}}{k - \frac{1}{4}}\right] \\
+&= -\frac{1}{4}\left(1 - (-1)^k\frac{\sqrt{2}}{2}\right)\frac{1}{k^2 - \frac{1}{16}}.
+\end{align*}
+Since $(-1)^{\ell+2} = (-1)^\ell$, subtracting $I(\ell+2)$ from $I(\ell)$ yields~\eqref{eq:s3-modes}. Because $1 - \frac{\sqrt{2}}{2} > 0$ ($2 > 1$, Lean~4 Theorem~8) and $\frac{1}{\ell^2 - 1/16} - \frac{1}{(\ell+2)^2 - 1/16} = \frac{1024(\ell+1)}{(16\ell^2-1)(16(\ell+2)^2-1)} > 0$ for all $\ell \ge 1$ (Lean~4 Theorems~5--7, \texttt{C02}), every mode $a_\ell^{(S^3)}$ is strictly negative.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{fig1_snowflaking_phase_diagram.png}
+\caption{\textbf{(a)} Complete exact snowflaking phase diagram $p_*(\F P^{d-1}, d_\BW) = \max(0, 1 - \frac{\beta(d-2)}{2})$ across real ($\beta=1$), complex ($\beta=2$), and quaternionic ($\beta=4$) projective spaces (Theorem~\ref{thm:phase-transition}), compared against the previous $2/\sqrt{d}$ MUB upper bound~\cite{Eriksson2026QMetrics}. \textbf{(b)} First violating Jacobi degree $k_*(p)$ on $\C P^2$ ($c_{k_*}(3, p) > 0$), escaping exponentially as $p \to 0^+$ due to the competition between the $x\to 1^-$ diagonal singularity ($-k^{-(3+p)}$) and the $x\to 0^+$ orthogonality cusp ($+(-1)^k k^{-3}$).}
+\label{fig:phase-diagram}
+\end{figure}
+
+\section{Unified Snowflaking Phase Transition on \texorpdfstring{$\F P^{d-1}$}{FP(d-1)}}\label{sec:phase-transition}
+
+Every compact rank-one projective symmetric space $\F P^{d-1}$ ($\F \in \{\R, \C, \HH\}$ with $d \ge 2$, or $\F = \OO$ with $d \in \{2, 3\}$; $\beta = \dim_\R \F \in \{1, 2, 4, 8\}$) is two-point homogeneous with squared-overlap coordinate $x = |\langle \psi | \phi \rangle|^2 \in [0, 1]$ (equivalently $x = \cos^2(\vartheta)$ where $\vartheta \in [0, \frac{\pi}{2}]$ is the projective geodesic distance). By the Bochner--Schoenberg--Gangolli theorem~\cite{Schoenberg1942,Gangolli1967}, the zonal spherical functions are the Jacobi polynomials $P_k^{(\alpha,\gamma)}(2x-1)$ with parameters
+\[
+\alpha := \frac{\beta(d-1)}{2} - 1 \ge -\frac{1}{2}, \qquad \gamma := \frac{\beta}{2} - 1 \in \left\{-\frac{1}{2},\, 0,\, 1,\, 3\right\},
+\]
+normalized by $P_k^{(\alpha,\gamma)}(1) = \binom{k+\alpha}{k} > 0$, orthogonal on $[0,1]$ against $w_{\alpha,\gamma}(x)\,dx := (1-x)^\alpha x^\gamma\,dx$. A continuous zonal kernel $f(x)$ with $f(1) = 0$ is of negative type on $\F P^{d-1}$ if and only if
+\begin{equation}\label{eq:gangolli-criterion}
+c_k(\F P^{d-1}; f) := \int_0^1 f(x)\, P_k^{(\alpha,\gamma)}(2x-1)\,(1-x)^\alpha x^\gamma\,dx \;\le\; 0 \qquad (\forall\, k \ge 1).
+\end{equation}
+For $d_\BW(|\psi\rangle,|\phi\rangle)^p = 2^{p/2}(1 - \sqrt{x})^{p/2}$, we drop the positive factor $2^{p/2}$ and write $c_k^{(\alpha,\gamma)}(p) := c_k(\F P^{d-1}; (1-\sqrt{x})^{p/2})$.
+
+\begin{theorem}[Exact Unified Snowflaking Phase Transition on $\F P^{d-1}$]\label{thm:phase-transition}
+For every compact rank-one projective space $\F P^{d-1}$ ($\beta = \dim_\R \F \in \{1, 2, 4, 8\}$, with $d \ge 2$ for $\R,\C,\HH$ and $d \in \{2,3\}$ for $\OO$), the exact Schoenberg snowflaking exponent of $d_\BW$ is
+\begin{equation}\label{eq:master-formula}
+p_*(\F P^{d-1}, d_\BW) = \max\!\left(0,\; 1 - \frac{\beta(d - 2)}{2}\right).
+\end{equation}
+Explicitly:
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2em]
+\item \emph{(Instantaneous Complex Collapse.)} One has $p_*(\C P^1, d_\BW) = 1$, whereas $p_*(\C P^{d-1}, d_\BW) = p_*(\Dens_d(\C), d_\BW) = 0$ for every $d \ge 3$: no positive power $d_\BW^p$ ($p > 0$) is of negative type on $\C P^2$.
+\item \emph{(Unique Real Fractional Critical Exponent.)} On the real projective plane $\R P^2$ ($d=3$, $\beta=1$),
+\[
+p_*(\R P^2, d_\BW) = \frac{1}{2},
+\]
+and the critical exponent $p = \frac{1}{2}$ is attained ($c_k(\R P^2, \frac{1}{2}) < 0$ for all $k \ge 1$).
+\item \emph{(Real Collapse for $d \ge 4$.)} $p_*(\R P^1, d_\BW) = 1$ and $p_*(\R P^{d-1}, d_\BW) = p_*(\Dens_d(\R), d_\BW) = 0$ for every $d \ge 4$.
+\item \emph{(Quaternionic and Octonionic Collapse.)} $p_*(\HH P^1, d_\BW) = p_*(\OO P^1, d_\BW) = 1$, whereas $p_*(\HH P^{d-1}, d_\BW) = p_*(\Dens_d(\HH), d_\BW) = 0$ for every $d \ge 3$ and $p_*(\OO P^2, d_\BW) = 0$.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Unified General-\texorpdfstring{$(\alpha,\gamma)$}{(a,g)} Upper Bound via Jacobi Operator Regularization}\label{subsec:unified-ub}
+
+We first prove the universal upper bound in~\eqref{eq:master-formula} simultaneously for \emph{all} $(\alpha, \gamma)$ (covering all $\F P^{d-1}$, including $\R P^1$, $\C P^{d-1}$, $\HH P^{d-1}$, and $\OO P^2$ in one stroke).
+
+\begin{proposition}[Unified Endpoint-Competition Upper Bound]\label{prop:unified-ub}
+Let $\alpha \ge -\frac{1}{2}$ and $\gamma \in \{-\frac{1}{2}, 0, 1, 3\}$ with $\alpha \ge \gamma$. For every $p = 2s \in (0, 2)$ satisfying
+\begin{equation}\label{eq:supercrit-cond}
+p > 1 - (\alpha - \gamma) = 1 - \frac{\beta(d-2)}{2},
+\end{equation}
+one has as $k \to \infty$ along even integers $k = 2m$:
+\begin{equation}\label{eq:unified-asymp}
+c_k^{(\alpha,\gamma)}(2s) = \frac{s\,\Gamma(\tfrac{3}{2})\Gamma(\gamma + \tfrac{3}{2})}{\pi}\, k^{-(\gamma+3)}\big(1 + o(1)\big) > 0.
+\end{equation}
+Consequently, $p_*(\F P^{d-1}, d_\BW) \le \max\!\left(0, 1 - \frac{\beta(d-2)}{2}\right)$ for all $\F \in \{\R, \C, \HH, \OO\}$ and all $d \ge 2$.
+\end{proposition}
+
+\begin{proof}
+Let $M := \lfloor \frac{\gamma + 5/2}{2} \rfloor + 1$ (explicitly, $M = 2$ for $\gamma \in \{-\frac{1}{2}, 0, 1\}$ and $M = 3$ for $\gamma = 3$). Because $\alpha - \gamma + 2s > 1$ by~\eqref{eq:supercrit-cond}, the integer $2M$ lies strictly inside the open interval $(\gamma + \frac{5}{2},\; 2s + \alpha + 5)$: indeed, $2M > \gamma + \frac{5}{2}$ by definition and $2M \le \gamma + \frac{9}{2} < \gamma + 5 < (\alpha + 2s - 1) + 5 = 2s + \alpha + 4 < 2s + \alpha + 5$.
+
+Near $x = 1$, writing $y = 1 - x$ gives $(1-\sqrt{1-y})^s = 2^{-s} y^s + \frac{s}{2^{s+2}} y^{s+1} + O(y^{s+2})$. Near $x = 0$, the binomial expansion of $(1-\sqrt{x})^s$ splits into an analytic function of $x$ plus half-integer powers $\sum_{r=1}^\infty d_r(s) x^{r - 1/2}$ with $d_1(s) = -s$. Define the regularized remainder
+\begin{equation}\label{eq:unified-decomp}
+R_s(x) := (1-\sqrt{x})^s - 2^{-s}(1-x)^s - \frac{s}{2^{s+2}}(1-x)^{s+1} - \sum_{r=1}^{M} d_r(s)\, x^{r-1/2}.
+\end{equation}
+We compute the $k$-th Jacobi integral against $P_k^{(\alpha,\gamma)}(2x-1)(1-x)^\alpha x^\gamma\,dx$ for each term of~\eqref{eq:unified-decomp}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{Diagonal singularity terms $(1-x)^\sigma$ ($\sigma \in \{s, s+1\}$).} By Rodrigues' formula $(1-x)^\alpha x^\gamma P_k^{(\alpha,\gamma)}(2x-1) = \frac{(-1)^k}{k!}\frac{d^k}{dx^k}[(1-x)^{k+\alpha} x^{k+\gamma}]$ and $k$-fold integration by parts (all boundary terms vanish since $\sigma, \alpha+1, \gamma+1 > 0$),
+\begin{align*}
+I_k^{(1)}(\alpha,\gamma;\sigma) &:= \int_0^1 (1-x)^\sigma P_k^{(\alpha,\gamma)}(2x-1)(1-x)^\alpha x^\gamma\,dx \\
+&= \frac{(-1)^k}{k!}\frac{\Gamma(\sigma+1)}{\Gamma(\sigma+1-k)}\frac{\Gamma(\sigma+\alpha+1)\Gamma(k+\gamma+1)}{\Gamma(\sigma+k+\alpha+\gamma+2)} \\
+&= -\frac{\Gamma(\sigma+1)\Gamma(\sigma+\alpha+1)\sin(\pi\sigma)}{\pi}\frac{\Gamma(k+\gamma+1)\Gamma(k-\sigma)}{k!\,\Gamma(k+\sigma+\alpha+\gamma+2)}.
+\end{align*}
+By Stirling's ratio, $\frac{\Gamma(k+\gamma+1)}{k!} = k^\gamma(1+O(k^{-1}))$ and $\frac{\Gamma(k-\sigma)}{\Gamma(k+\sigma+\alpha+\gamma+2)} = k^{-(\alpha+\gamma+2+2\sigma)}(1+O(k^{-1}))$; the $\gamma$ exponents cancel identically, leaving $I_k^{(1)}(\alpha,\gamma; s) = -\Theta(k^{-(\alpha + 2 + 2s)})$ and $I_k^{(1)}(\alpha,\gamma; s+1) = O(k^{-(\alpha + 4 + 2s)})$. Under~\eqref{eq:supercrit-cond}, $\alpha + 2 + 2s > \gamma + 3$, so both terms are $o(k^{-(\gamma+3)})$.
+
+\item \emph{Orthogonality cusp terms $x^{r-1/2}$ ($1 \le r \le M$).} By Rodrigues' formula and $k$-fold integration by parts for $\nu = r - \frac{1}{2}$,
+\begin{align*}
+I_k^{(\nu)}(\alpha,\gamma) &:= \int_0^1 x^\nu P_k^{(\alpha,\gamma)}(2x-1)(1-x)^\alpha x^\gamma\,dx \\
+&= \frac{1}{k!}\frac{\Gamma(\nu+1)}{\Gamma(\nu+1-k)}\frac{\Gamma(k+\alpha+1)\Gamma(\nu+\gamma+1)}{\Gamma(k+\alpha+\gamma+\nu+2)}.
+\end{align*}
+At $r = 1$ ($\nu = \frac{1}{2}$), Euler's reflection identity $\Gamma(\frac{3}{2}-k)\Gamma(k-\frac{1}{2}) = (-1)^{k-1}\pi$ and $d_1(s) = -s$ give
+\begin{align*}
+d_1(s)\, I_k^{(1/2)}(\alpha,\gamma)
+&= (-1)^k \frac{s\,\Gamma(\tfrac{3}{2})\Gamma(\gamma+\tfrac{3}{2})}{\pi}
+\frac{\Gamma(k+\alpha+1)\Gamma(k-\tfrac{1}{2})}{k!\,\Gamma(k+\alpha+\gamma+\tfrac{5}{2})} \\
+&= (-1)^k \frac{s\,\Gamma(\tfrac{3}{2})\Gamma(\gamma+\tfrac{3}{2})}{\pi}\, k^{-(\gamma+3)}\big(1 + O(k^{-1})\big),
+\end{align*}
+where the $\alpha$ exponents cancel identically! For every $r \ge 2$, the same Stirling ratio yields $I_k^{(r-1/2)}(\alpha,\gamma) = O(k^{-(\gamma + 2r + 1)}) = O(k^{-(\gamma + 5)}) = o(k^{-(\gamma+3)})$.
+
+\item \emph{Regularized remainder $R_s(x)$.} Consider the self-adjoint Jacobi differential operator
+\[
+\mathcal{L}_{\alpha,\gamma}[f](x) := (1-x)^{-\alpha} x^{-\gamma}\frac{d}{dx}\Big[(1-x)^{\alpha+1} x^{\gamma+1} f'(x)\Big],
+\]
+whose eigenfunctions are $P_k^{(\alpha,\gamma)}(2x-1)$ with eigenvalue $-\lambda_k := -k(k+\alpha+\gamma+1)$~\cite[Ch.~IV]{Szego1975}. For any $f \in C^2(0,1)$ and $P(x) := P_k^{(\alpha,\gamma)}(2x-1)$, Green's identity reads
+\[
+\int_0^1 \big(\mathcal{L}_{\alpha,\gamma}[f]\, P - f\,\mathcal{L}_{\alpha,\gamma}[P]\big)\,w_{\alpha,\gamma}(x)\,dx
+= \Big[(1-x)^{\alpha+1} x^{\gamma+1}\big(f'(x) P(x) - f(x) P'(x)\big)\Big]_{0^+}^{1^-}.
+\]
+Set $f_j := \mathcal{L}_{\alpha,\gamma}^j[R_s]$ for $0 \le j \le M$. Since $P(x)$ and $P'(x)$ are polynomials (hence $O(1)$ on $[0,1]$), we check both boundary terms and $L^2$-integrability at each endpoint (noting $\alpha \ge -\frac{1}{2}$ and $\gamma \ge -\frac{1}{2}$, so $\alpha + 1 \ge \frac{1}{2} > 0$ and $\gamma + 1 \ge \frac{1}{2} > 0$ in all cases, including $\R P^1$ where $\alpha = -\frac{1}{2}$):
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+\item \emph{Near $x = 1$:} $R_s(x) = g_0(x) + O((1-x)^{s+2})$ with $g_0$ smooth at $x=1$, and each application of $\mathcal{L}_{\alpha,\gamma}$ preserves smoothness of $g_j$ while lowering the singular exponent by $1$, giving $f_j(x) = g_j(x) + O((1-x)^{s+2-j})$ and $f_j'(x) = g_j'(x) + O((1-x)^{s+1-j})$. Because $2M < 2s + \alpha + 5$, for every $0 \le j \le M - 1$ we have $\alpha + s + 2 - j \ge \alpha + s + 3 - M > \frac{\alpha + 1}{2} \ge \frac{1}{4} > 0$. Thus both $(1-x)^{\alpha+1} f_j'(x) P(x) = O((1-x)^{\alpha+1} + (1-x)^{\alpha+s+2-j})$ and $(1-x)^{\alpha+1} f_j(x) P'(x) = O((1-x)^{\alpha+1} + (1-x)^{\alpha+s+3-j})$ vanish as $x \to 1^-$. At $j = M$, the smooth part $g_M$ lies in $L^2([1/2,1], w_{\alpha,\gamma})$ because $(1-x)^\alpha \in L^1([1/2,1])$ ($\alpha \ge -\frac{1}{2} > -1$), and the singular part satisfies $|(1-x)^{s+2-M}|^2(1-x)^\alpha = (1-x)^{2(s+2-M)+\alpha} \in L^1([1/2,1])$ because $2(s+2-M) + \alpha > -1$.
+\item \emph{Near $x = 0$:} Writing $u = \sqrt{x}$, $R_s(u^2) = h_0(u^2) + O(u^{2M+1})$ with $h_0$ analytic near $0$, and $\mathcal{L}_{\alpha,\gamma}[u^n] = \frac{n(n+2\gamma+1)}{4}u^{n-2} + O(u^n)$. Hence $f_j(u^2) = h_j(u^2) + O(u^{2M+1-2j})$ and $f_j'(x) = \frac{1}{2u}\frac{d}{du}f_j(u^2) = h_j'(u^2) + O(u^{2M-1-2j})$. Since $x^{\gamma+1} = u^{2\gamma+2}$ with $2\gamma+2 = \beta \ge 1$, for every $0 \le j \le M-1$ both $x^{\gamma+1} f_j'(x) P(x) = O(u^{2\gamma+2} + u^{2\gamma+1+2(M-j)})$ and $x^{\gamma+1} f_j(x) P'(x) = O(u^{2\gamma+2} + u^{2\gamma+3+2(M-j)})$ vanish as $u \to 0^+$ (as $2\gamma + 1 + 2(M-j) \ge 2\gamma + 3 \ge 2$). At $j = M$, $f_M(u^2) = h_M(u^2) + O(u)$ is bounded near $0$, hence in $L^2([0,1/2], w_{\alpha,\gamma})$ since $\gamma \ge -\frac{1}{2} > -1$.
+\end{itemize}
+Iterating Green's identity $M$ times with vanishing boundary terms and applying Cauchy--Schwarz in $L^2([0,1], w_{\alpha,\gamma})$ gives
+\[
+\left|\int_0^1 R_s(x) P_k^{(\alpha,\gamma)}(2x-1)\,w_{\alpha,\gamma}(x)\,dx\right|
+\le \frac{\|\mathcal{L}_{\alpha,\gamma}^M[R_s]\|_{L^2(w_{\alpha,\gamma})}}{\lambda_k^M}\,\|P_k^{(\alpha,\gamma)}\|_{L^2(w_{\alpha,\gamma})}
+= O\!\left(k^{-(2M + 1/2)}\right),
+\]
+using the standard Jacobi $L^2$-norm formula~\cite[Eq.~(4.3.3)]{Szego1975},
+\[
+\|P_k^{(\alpha,\gamma)}(2x-1)\|_{L^2(w_{\alpha,\gamma})}^2
+= \frac{\Gamma(k+\alpha+1)\Gamma(k+\gamma+1)}{(2k+\alpha+\gamma+1)\,k!\,\Gamma(k+\alpha+\gamma+1)}
+= \Theta(k^{-1}).
+\]
+Since $2M + \frac{1}{2} > \gamma + 3$, the remainder is $o(k^{-(\gamma+3)})$.
+\end{enumerate}
+Summing the three contributions for even $k = 2m \to \infty$ proves~\eqref{eq:unified-asymp}. Thus $c_{2m}^{(\alpha,\gamma)}(2s) > 0$ for large $m$, violating~\eqref{eq:gangolli-criterion}. By Schoenberg subordination, $p_*(\F P^{d-1}, d_\BW) \le \max(0, 1 - \frac{\beta(d-2)}{2})$.
+\end{proof}
+
+\begin{remark}[Elementary Exact Identities for $\C P^2$ and $\R P^3$]\label{rem:cp2-rp3-elementary}
+In the two lowest-dimensional collapse cases, Proposition~\ref{prop:unified-ub} simplifies even further to explicit rational/trigonometric formulas certified in our artifact suite:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+\item On $\C P^2$ ($\alpha=1, \gamma=0$), $(1-x)P_k^{(1,0)}(2x-1) = \frac{1}{2}(P_k(2x-1) - P_{k+1}(2x-1))$ and $\int_0^1 \sqrt{x}\,P_k(2x-1)\,dx = \frac{2(-1)^{k-1}}{(2k-1)(2k+1)(2k+3)}$, giving the exact rational cusp contribution
+\[
+(-1)^k \frac{4s(k+1)}{(2k-1)(2k+1)(2k+3)(2k+5)} \sim (-1)^k \frac{s}{4k^3}
+\]
+(Lean~4 Theorems~9--10, \texttt{C03}).
+\item On $\R P^3$ ($\alpha=\frac{1}{2}, \gamma=-\frac{1}{2}$), $P_k^{(1/2,-1/2)}(\cos 2\phi) = \frac{\binom{2k}{k}}{4^k}\frac{\sin((2k+1)\phi)}{\sin\phi}$ (\texttt{C07}), reducing $c_k(\R P^3, p)$ to $2^{p/2+1}\frac{\binom{2k}{k}}{4^k}\int_0^{\pi/2}\sin^p(\phi/2)\sin\phi\sin((2k+1)\phi)\,d\phi$, where two elementary integrations by parts and the Riemann--Lebesgue lemma yield $(2k+1)^2 J_{2m}(p) \to \frac{p}{2}2^{-p/2} > 0$.
+\end{itemize}
+\end{remark}
+
+Proposition~\ref{prop:unified-ub} and Theorem~\ref{thm:euler-schoenberg}(2) immediately establish parts~\textup{(1)}, \textup{(3)}, and~\textup{(4)} of Theorem~\ref{thm:phase-transition} (noting $\OO P^1 \cong S^8$ has $p_* = 1$ by Theorem~\ref{thm:euler-schoenberg}(1) with $\alpha=\frac{1}{4}$ and $p_* \le 1$ by Proposition~\ref{prop:unified-ub}), as well as the upper bound $p_*(\R P^2, d_\BW) \le \frac{1}{2}$. It remains only to prove attainability of the unique fractional critical exponent $p = \frac{1}{2}$ on $\R P^2$.
+
+\subsection{Proof of Theorem~\texorpdfstring{\ref{thm:phase-transition}}{2}(2): All-\texorpdfstring{$k$}{k} Critical Attainment at \texorpdfstring{$p_*(\R P^2, d_\BW) = \frac{1}{2}$}{p*(RP2, dBW) = 1/2}}\label{subsec:rp2-proof}
+
+On $\R P^2$ ($\beta=1$, $d=3$), we have $\alpha = 0$, $\gamma = -\frac{1}{2}$, and invariant measure $x^{-1/2}\,dx = 2\,du$ under $x = u^2$. The quadratic transformation~\cite[Thm.~4.1]{Szego1975} gives $P_k^{(0,-1/2)}(2u^2 - 1) = P_{2k}(u)$ identically (\texttt{C04}). Thus, for $s = p/2 \in (0, 1)$,
+\[
+\frac{1}{2}\,c_k(\R P^2, 2s) = I_{2k}(s) := \int_0^1 (1-u)^s P_{2k}(u)\,du = F_{2k}(s) - G_{2k}(s),
+\]
+where $F_{2k}(s) := \int_{-1}^1 (1-u)^s P_{2k}(u)\,du$ and $G_{2k}(s) := \int_0^1 (1+u)^s P_{2k}(u)\,du$ (since $P_{2k}(-u)=P_{2k}(u)$).
+
+\begin{lemma}[Exact Double-IBP Triple Cancellation \& Uniform $L^2$ Remainder Bound]\label{lem:rp2-ibp}
+For every integer $k \ge 1$ and every $s \in (0, 1)$,
+\begin{equation}\label{eq:rp2-decomp}
+I_{2k}(s) = -A_k(s) + (-1)^k B_k(s) - R_{2k}(s),
+\end{equation}
+where
+\[
+A_k(s) := \frac{2^{s+1}\Gamma(s+1)^2\sin(\pi s)}{\pi}\frac{\Gamma(2k-s)}{\Gamma(2k+s+2)} > 0, \qquad
+B_k(s) := \frac{s}{(2k-1)(2k+2)}\frac{\binom{2k}{k}}{4^k} > 0,
+\]
+and for all $k \ge 1$ and all $s \in [\frac{1}{4}, 1)$ the remainder obeys the uniform strict bound
+\begin{equation}\label{eq:rp2-rem-bound}
+|R_{2k}(s)| < \frac{1}{3}\, B_k(s).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By Rodrigues' formula on $[-1,1]$, $F_{2k}(s) = \frac{2^{s+1}\Gamma(s+1)^2}{\Gamma(s+1-2k)\Gamma(s+2k+2)} = -A_k(s)$ via Euler's reflection formula $\Gamma(s+1-2k)\Gamma(2k-s) = -\frac{\pi}{\sin(\pi s)}$. For $G_{2k}(s)$, substitute $(4k+1)P_{2k} = P_{2k+1}' - P_{2k-1}'$ and integrate by parts once; boundary terms vanish at $u=1$ ($P_{2k+1}(1)=P_{2k-1}(1)=1$) and $u=0$ ($P_{2k+1}(0)=P_{2k-1}(0)=0$), leaving
+\[
+G_{2k}(s) = -\frac{s}{4k+1}\int_0^1 (1+u)^{s-1}\big(P_{2k+1}(u) - P_{2k-1}(u)\big)\,du.
+\]
+Substitute $P_{2k+1} = \frac{P_{2k+2}'-P_{2k}'}{4k+3}$ and $P_{2k-1} = \frac{P_{2k}'-P_{2k-2}'}{4k-1}$ and integrate by parts a second time. Again the $u=1$ boundary term vanishes, while at $u=0$ we obtain
+\[
+-G_{2k}(s) = \frac{s}{4k+1}\left[\frac{P_{2k}(0) - P_{2k+2}(0)}{4k+3} + \frac{P_{2k}(0) - P_{2k-2}(0)}{4k-1}\right] - R_{2k}(s),
+\]
+with $R_{2k}(s) := \frac{s(1-s)}{4k+1}\int_0^1 (1+u)^{s-2}\big[\frac{P_{2k+2}-P_{2k}}{4k+3} - \frac{P_{2k}-P_{2k-2}}{4k-1}\big]\,du$. Using $P_{2k}(0) = (-1)^k\frac{\binom{2k}{k}}{4^k}$, we have $P_{2k+2}(0) = -\frac{2k+1}{2k+2}P_{2k}(0)$ and $P_{2k-2}(0) = -\frac{2k}{2k-1}P_{2k}(0)$, whence all three denominators $4k+3$, $4k-1$, and $4k+1$ cancel identically (Lean~4 Theorem~11, \texttt{C04}):
+\[
+\frac{1}{4k+1}\left[\frac{4k+3}{(2k+2)(4k+3)} + \frac{4k-1}{(2k-1)(4k-1)}\right]P_{2k}(0)
+= \frac{1}{(2k-1)(2k+2)}P_{2k}(0) = (-1)^k\frac{B_k(s)}{s}.
+\]
+To prove~\eqref{eq:rp2-rem-bound}, rewrite the bracketed polynomial in $R_{2k}(s)$ by collecting the $P_{2k}$ coefficient:
+\begin{align*}
+Q_{2k}(u) &:= \frac{P_{2k+2}(u) - P_{2k}(u)}{4k+3} - \frac{P_{2k}(u) - P_{2k-2}(u)}{4k-1} \\
+&\phantom{:}= \frac{P_{2k+2}(u)}{4k+3} - \frac{8k+2}{(4k+3)(4k-1)}\,P_{2k}(u) + \frac{P_{2k-2}(u)}{4k-1}.
+\end{align*}
+Since even Legendre polynomials are mutually orthogonal on $[0,1]$ with $\int_0^1 P_{2m}(u)P_{2n}(u)\,du = \frac{\delta_{mn}}{4m+1}$ (as $P_{2m}$ is even and $\int_{-1}^1 P_r^2 = \frac{2}{2r+1}$), Parseval's identity gives $\int_0^1 Q_{2k}(u)^2\,du = L_{2,k}$, while $\int_0^1 (1+u)^{2s-4}\,du = \frac{1 - 2^{2s-3}}{3 - 2s}$. Applying Cauchy--Schwarz on $[0,1]$ directly yields
+\begin{align*}
+|R_{2k}(s)|^2 &\le \frac{s^2(1-s)^2}{(4k+1)^2}\,\frac{1 - 2^{2s-3}}{3 - 2s}\, L_{2,k}, \\
+L_{2,k} &:= \frac{1}{(4k+3)^2(4k+5)} + \frac{(8k+2)^2}{(4k+3)^2(4k-1)^2(4k+1)} + \frac{1}{(4k-1)^2(4k-3)}.
+\end{align*}
+We bound the three factors uniformly for all $k \ge 1$ and $s \in [\frac{1}{4}, 1)$:
+\begin{enumerate}[label=(\roman*),leftmargin=1.8em,itemsep=1pt]
+\item Since $1 - 2^{2s-3} < 1$ and $9(3-2s) - 40(1-s)^2 = (4s-1)(13-10s) \ge 0$ on $[\frac{1}{4}, 1]$ (Lean~4 Theorems~17--18, \texttt{C06}), we have $(1-s)^2\frac{1-2^{2s-3}}{3-2s} < \frac{9}{40}$.
+\item Elementary Wallis lower bound: $\big(\frac{\binom{2k}{k}}{4^k}\big)^2 \ge \frac{1}{4k}$ for all $k \ge 1$, proved by induction from $k=1$ ($\frac{1}{4}=\frac{1}{4}$) and $(2k+1)^2(k+1) - (2k+2)^2 k = k+1 > 0$ (Lean~4 Theorems~15--16, \texttt{C06}).
+\item Writing $k = m+1$ ($m \ge 0$), clearing denominators of $\frac{4}{9} - L_{2,k}\frac{((2k-1)(2k+2))^2\cdot 4k}{(4k+1)^2}$ produces the degree-$8$ polynomial
+\begin{align*}
+N(m) &= 34020 + 752256 m + 3439392 m^2 + 7166368 m^3 + 8232064 m^4 \\
+&\quad + 5550208 m^5 + 2186752 m^6 + 464896 m^7 + 40960 m^8,
+\end{align*}
+whose every coefficient is strictly positive (Lean~4 Theorem~19, \texttt{C06}).
+\end{enumerate}
+Multiplying (i)--(iii) gives $|R_{2k}(s)|^2 / B_k(s)^2 < \frac{9}{40}\cdot\frac{4}{9} = \frac{1}{10} < \frac{1}{9}$ (Lean~4 Theorem~20), proving~\eqref{eq:rp2-rem-bound}.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{thm:phase-transition}(2)]
+At $s = \frac{1}{4}$ ($p = \frac{1}{2}$), Euler's reflection formula $\Gamma(\frac{1}{4})\Gamma(\frac{3}{4}) = \pi\sqrt{2}$ eliminates both $\pi$ and $\Gamma(\frac{1}{4})$ from $A_k(\frac{1}{4})$, yielding exact algebraic values in $\Q(2^{1/4})$:
+\[
+A_1\!\left(\tfrac{1}{4}\right) = \frac{8}{195}\,2^{1/4}, \qquad
+A_2\!\left(\tfrac{1}{4}\right) = \frac{88}{9945}\,2^{1/4}, \qquad
+B_2\!\left(\tfrac{1}{4}\right) = \frac{1}{192}.
+\]
+Thus $\frac{A_2(1/4)}{B_2(1/4)} = \frac{5632}{3315}\,2^{1/4} > 2$, because $2\cdot 5632^4 = 2{,}012{,}243{,}717{,}783{,}552 > 1{,}932{,}209{,}057{,}610{,}000 = 16\cdot 3315^4$ (Lean~4 Theorem~14, \texttt{C05}). Moreover, for every $k \ge 1$, the ratio of step factors is
+\[
+\frac{A_{k+1}(\frac{1}{4})/A_k(\frac{1}{4})}{B_{k+1}(\frac{1}{4})/B_k(\frac{1}{4})}
+= \frac{(8k-1)(8k+3)(8k+16)}{(8k+9)(8k+13)(8k-4)} > 1,
+\]
+because the numerator and denominator share their first three coefficients and differ identically by $+420$ (Lean~4 Theorems~12--13, \texttt{C05}):
+\begin{equation}\label{eq:ramanujan-420}
+(8k - 1)(8k + 3)(8k + 16) - (8k + 9)(8k + 13)(8k - 4) = 420.
+\end{equation}
+By induction, $A_k(\frac{1}{4}) > 2 B_k(\frac{1}{4})$ for every $k \ge 2$. Combining this with~\eqref{eq:rp2-decomp} and~\eqref{eq:rp2-rem-bound} (Lean~4 Theorem~21):
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item For $k = 1$: $(-1)^1 = -1$, so $I_2(\frac{1}{4}) < -A_1(\frac{1}{4}) - B_1(\frac{1}{4}) + \frac{1}{3}B_1(\frac{1}{4}) < 0$.
+\item For all $k \ge 2$: $I_{2k}(\frac{1}{4}) < -2 B_k(\frac{1}{4}) + B_k(\frac{1}{4}) + \frac{1}{3}B_k(\frac{1}{4}) = -\frac{2}{3}B_k(\frac{1}{4}) < 0$.
+\end{itemize}
+Hence $c_k(\R P^2, \frac{1}{2}) < 0$ for all $k \ge 1$ (Figure~\ref{fig:euler-rp2}(b)), proving $p_*(\R P^2, d_\BW) \ge \frac{1}{2}$. Combined with Proposition~\ref{prop:unified-ub} (or directly with Lemma~\ref{lem:rp2-ibp} and Lean~4 Theorem~22: $I_{4m}(s) > \frac{2}{3}B_{2m}(s) - A_{2m}(s) > 0$ for large $m$ whenever $s > \frac{1}{4}$), we conclude $p_*(\R P^2, d_\BW) = \frac{1}{2}$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{fig2_euler_schoenberg_and_rp2_margin.png}
+\caption{\textbf{(a)} Closed-form $S^3$ Chebyshev--Gegenbauer modes $-a_\ell^{(S^3)} > 0$ of $d_\BW^1$ on $\Dens_2(\C)$ (Theorem~\ref{thm:euler-schoenberg}(3)). \textbf{(b)} All-$k$ inductive verification of $p_*(\R P^2, d_\BW) = \frac{1}{2}$ (Theorem~\ref{thm:phase-transition}(2)): the Ramanujan $+420$ step guarantees $A_k/B_k > 2$ for all $k \ge 2$, staying strictly above the polynomial Cauchy--Schwarz ceiling $1 + \mathrm{cs\_rem}(k)/B_k < \frac{4}{3}$.}
+\label{fig:euler-rp2}
+\end{figure}
+
+\section{Trace-Distance Ptolemaic Rigidity and Quantum--Classical Parallelogram Separation}\label{sec:trace-ptolemy}
+
+We now determine the exact Ptolemaic geometry of the trace distance $d_1(\rho,\sigma) = \frac{1}{2}\|\rho-\sigma\|_1$ in every dimension, revealing a striking dichotomy between global four-point Ptolemaic constants (where quantum coherence has zero effect) and affine parallelogram constants (where coherence produces a strict separation).
+
+\begin{theorem}[Trace-Distance Ptolemaic Rigidity \& Parallelogram Separation]\label{thm:trace-ptolemy}
+\leavevmode
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2em]
+\item \emph{(Complete Dimension-Exact Trace-Distance Ladder.)} For every integer $d \ge 2$,
+\[
+\Pi(\Dens_d(\C), d_1) = \Pi(\Delta_{d-1}, d_1) = \begin{cases} 1, & d = 2, \\ \frac{4}{3}, & d = 3, \\ 2, & d \ge 4. \end{cases}
+\]
+In particular, quantum coherence cannot increase $\Pi(\Dens_3(\C), d_1)$ above the classical simplex value $\tfrac{4}{3}$.
+\item \emph{(Strict Quantum--Classical Parallelogram Separation in $d = 3$.)} On affine parallelograms ($\rho_1+\rho_2 = \rho_3+\rho_4$),
+\[
+\Pi_\sym(\Delta_2, d_1) = \frac{5}{4} \;<\; \frac{4}{3} = \Pi_\sym(\Dens_3(\R), d_1) = \Pi_\sym(\Dens_3(\C), d_1).
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Proof of \textup{(1)}.} For completeness we verify all three regimes directly. In $d = 2$, $d_1(\rho_u, \rho_v) = \frac{1}{2}\|u - v\|_2$ is Euclidean on the Bloch ball $B^3$, so $\Pi(\Dens_2(\C), d_1) = \Pi(\Delta_1, d_1) = 1$. For any metric space $(X, d)$ and any four points $(x_1, x_2, x_3, x_4)$, let $u=d(x_1,x_2)$, $v=d(x_3,x_4)$, $w=d(x_1,x_4)$, $z=d(x_2,x_3)$ be the four cycle edges and $x=d(x_1,x_3)$, $y=d(x_2,x_4)$ the two diagonals. The dihedral symmetry group $D_4$ of the $4$-cycle $(x_1,x_2,x_3,x_4)$ acts transitively on the four edges $\{u,v,w,z\}$ while preserving both the diagonal product $xy$ and the denominator $uv + wz$. Hence we may assume without loss of generality that $w = \min(u, v, w, z)$. By the triangle inequality, $x \le w + v$ and $y \le u + w$, whence
+\[
+2(uv + wz) - xy \;\ge\; 2(uv + wz) - (w + v)(u + w) \;=\; (u - w)(v - w) + 2w(z - w) \;\ge\; 0,
+\]
+proving the universal metric ceiling $\Pi(X, d) \le 2$. In $d \ge 4$, the four classical states $(\frac{1}{2},\frac{1}{2},0,0)$, $(0,0,\frac{1}{2},\frac{1}{2})$, $(\frac{1}{2},0,\frac{1}{2},0)$, $(0,\frac{1}{2},0,\frac{1}{2}) \in \Delta_3 \subset \Delta_{d-1}$ have diagonal distances $1, 1$ and all four side distances $\frac{1}{2}$, attaining $\frac{1\cdot 1}{1/4 + 1/4} = 2$.
+
+In $d = 3$, the four classical states $(0,0,1), (\frac{1}{2},\frac{1}{2},0), (0,1,0), (\frac{1}{2},0,\frac{1}{2}) \in \Delta_2$ have $d_1(0,1)=d_1(2,3)=d_1(0,2)=1$ and $d_1(0,3)=d_1(1,2)=d_1(1,3)=\frac{1}{2}$, giving $\Pi(\Dens_3(\C), d_1) \ge \Pi(\Delta_2, d_1) \ge \frac{1\cdot 1}{1\cdot(1/2) + (1/2)\cdot(1/2)} = \frac{4}{3}$. To prove the matching upper bound $\Pi(\Dens_3(\C), d_1) \le \frac{4}{3}$, let $\rho, \sigma \in \Dens_3(\C)$ and set $X := \rho - \sigma \in \Msa(\C)$ (traceless $3\times 3$ Hermitian matrices). Let $\lambda_1 \ge \lambda_2 \ge \lambda_3$ be the eigenvalues of $X$. Since $\lambda_1 + \lambda_2 + \lambda_3 = 0$, the extreme eigenvalue of largest modulus equals the sum of the moduli of the other two, so
+\[
+d_1(\rho,\sigma) = \frac{1}{2}\big(|\lambda_1| + |\lambda_2| + |\lambda_3|\big) = \max(|\lambda_1|, |\lambda_2|, |\lambda_3|) = \|X\|_\op.
+\]
+Rescaling by $\|X\|_\op > 0$ and replacing $X$ by $-X$ if needed, the spectrum of $X/\|X\|_\op$ is $(1, -t, -(1-t))$ for some $t \in [0, 1]$. Its squared Frobenius norm satisfies (Lean~4 Theorems~23--25, \texttt{C08}):
+\begin{equation}\label{eq:frob-sandwich}
+\frac{\|X\|_F^2}{\|X\|_\op^2} = 1 + t^2 + (1-t)^2 = \frac{3}{2} + 2\left(t - \frac{1}{2}\right)^2 = 2 - 2t(1-t) \in \left[\frac{3}{2},\; 2\right].
+\end{equation}
+Thus $\sqrt{\frac{3}{2}}\, d_1(\rho,\sigma) \le \|\rho - \sigma\|_F \le \sqrt{2}\, d_1(\rho,\sigma)$ for all $\rho,\sigma \in \Dens_3(\C)$. Applying Ptolemy's inequality in the Hilbert space $(\Msa(\C), \|\cdot\|_F)$ to any $\rho_1,\rho_2,\rho_3,\rho_4 \in \Dens_3(\C)$ yields
+\begin{align*}
+\frac{3}{2}\,d_1(\rho_1,\rho_2)\,d_1(\rho_3,\rho_4)
+&\le \|\rho_1-\rho_2\|_F\,\|\rho_3-\rho_4\|_F \\
+&\le \|\rho_1-\rho_3\|_F\,\|\rho_2-\rho_4\|_F + \|\rho_1-\rho_4\|_F\,\|\rho_2-\rho_3\|_F \\
+&\le 2\big(d_1(\rho_1,\rho_3)\,d_1(\rho_2,\rho_4) + d_1(\rho_1,\rho_4)\,d_1(\rho_2,\rho_3)\big),
+\end{align*}
+and dividing by $\frac{3}{2}$ gives $d_1(\rho_1,\rho_2)d_1(\rho_3,\rho_4) \le \frac{4}{3}\big(d_1(\rho_1,\rho_3)d_1(\rho_2,\rho_4) + d_1(\rho_1,\rho_4)d_1(\rho_2,\rho_3)\big)$ (Lean~4 Theorem~26).
+
+\emph{Proof of \textup{(2)}.} For any affine parallelogram $\rho_1+\rho_2 = \rho_3+\rho_4$ in $\Delta_2$, write $A := \frac{\rho_1-\rho_2}{2}$ and $B := \frac{\rho_3-\rho_4}{2}$ in $\R^3_0 := \{x \in \R^3 : x_1+x_2+x_3 = 0\}$ equipped with $\|x\|_\infty = d_1(x,0)$. The Ptolemaic ratio is $\frac{4\|A\|_\infty\|B\|_\infty}{\|A+B\|_\infty^2 + \|A-B\|_\infty^2}$. By homogeneity, coordinate permutation, and sign flips ($A \leftrightarrow \pm A$, $B \leftrightarrow \pm B$, $A \leftrightarrow B$), assume without loss of generality that $\|A\|_\infty = 1 \ge r := \|B\|_\infty > 0$, $A = (1, -t, -(1-t))$ with $t \in [0,1]$, and $B = (b_1, b_2, b_3)$ with $b_1 \ge 0$. Set $u := \|A+B\|_\infty$ and $v := \|A-B\|_\infty$.
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{Case 1 ($b_1 = r$).} Looking at the first coordinate, $u \ge 1 + r$ and $v \ge 1 - r$, so $u^2 + v^2 \ge 2 + 2r^2 \ge 4r > \frac{16}{5}r$, giving ratio $\le 1 < \frac{5}{4}$.
+\item \emph{Case 2 ($b_1 < r$).} Since $b_1 \ge 0$ and $b_1 + b_2 + b_3 = 0$, the coordinate of largest modulus must be negative, i.e.\ either $b_2 = -r$ or $b_3 = -r$. Swapping coordinates $2 \leftrightarrow 3$ (which sends $t \mapsto 1-t \in [0,1]$) we may assume $b_2 = -r$, so $b_3 = r - b_1 \ge 0$. Reading coordinates $1$ and $2$ of $A+B$ and coordinate $3$ of $A-B$ gives
+\[
+u \ge 1 + b_1, \qquad u \ge t + r, \qquad v \ge (1 - t) + (r - b_1).
+\]
+Summing these three inequalities cancels both $t$ and $b_1$ identically: $2u + v \ge 2 + 2r$. By Cauchy--Schwarz and AM--GM (Lean~4 Theorems~27--28, \texttt{C09}),
+\[
+5(u^2 + v^2) = (2u + v)^2 + (u - 2v)^2 \ge 4(1 + r)^2 = 16r + 4(1-r)^2 \ge 16r,
+\]
+so $\frac{4r}{u^2+v^2} \le \frac{5}{4}$. Equality is attained on the valid denominator-$15$ simplex parallelogram in $\Delta_2$:
+\begin{align*}
+\rho_0 &= \tfrac{1}{15}(10, 2, 3), & \rho_1 &= \tfrac{1}{15}(0, 8, 7), & \rho_2 &= \tfrac{1}{15}(8, 0, 7), & \rho_3 &= \tfrac{1}{15}(2, 10, 3),
+\end{align*}
+with $\rho_0 + \rho_1 = \rho_2 + \rho_3 = \frac{2}{3}(1,1,1)$ (corresponding to $A = \frac{1}{15}(5, -3, -2)$ and $B = \frac{1}{15}(3, -5, 2)$), which has $d_1(\rho_0,\rho_1)=d_1(\rho_2,\rho_3)=\frac{2}{3}$, $d_1(\rho_0,\rho_2)=d_1(\rho_1,\rho_3)=\frac{4}{15}$, $d_1(\rho_0,\rho_3)=d_1(\rho_1,\rho_2)=\frac{8}{15}$, and Ptolemaic ratio $\frac{(2/3)^2}{(4/15)^2 + (8/15)^2} = \frac{5}{4}$ (Lean~4 Theorem~29, \texttt{C09}).
+\end{itemize}
+
+For the quantum upper bound, $\Pi_\sym(\Dens_3(\C), d_1) \le \Pi(\Dens_3(\C), d_1) = \frac{4}{3}$ by part~\textup{(1)}. To attain $\frac{4}{3}$ in $\Dens_3(\R)$, take $e_1 = (1,0,0)^T$, $v = (\frac{1}{3}, \frac{2\sqrt{2}}{3}, 0)^T$, and set
+\[
+A := \frac{3}{2}|e_1\rangle\langle e_1| - \frac{1}{2}I_3 = \operatorname{diag}\!\left(1,-\tfrac{1}{2},-\tfrac{1}{2}\right), \qquad
+B := \frac{3}{2}|v\rangle\langle v| - \frac{1}{2}I_3 = \begin{pmatrix} -\frac{1}{3} & \frac{\sqrt{2}}{3} & 0 \\ \frac{\sqrt{2}}{3} & \frac{5}{6} & 0 \\ 0 & 0 & -\frac{1}{2}\end{pmatrix}.
+\]
+Both $A$ and $B$ are traceless with spectrum $(1,-\frac{1}{2},-\frac{1}{2})$, so $\|A\|_\op = \|B\|_\op = 1$ and the four states $\rho_{0,1} := \frac{1}{3}(I_3 \pm A)$, $\rho_{2,3} := \frac{1}{3}(I_3 \pm B)$ lie in $\Dens_3(\R)$ (spectra $(\frac{2}{3},\frac{1}{6},\frac{1}{6})$ and $(0,\frac{1}{2},\frac{1}{2})$). Direct characteristic-polynomial evaluation in $\Q(\sqrt{2})$ gives (Lean~4 Theorem~30, \texttt{C10}):
+\begin{align*}
+A + B &= \begin{pmatrix} \frac{2}{3} & \frac{\sqrt{2}}{3} & 0 \\ \frac{\sqrt{2}}{3} & \frac{1}{3} & 0 \\ 0 & 0 & -1 \end{pmatrix} \quad \text{has spectrum } (1, 0, -1) \implies \|A+B\|_\op = 1,\\
+A - B &= \begin{pmatrix} \frac{4}{3} & -\frac{\sqrt{2}}{3} & 0 \\ -\frac{\sqrt{2}}{3} & -\frac{4}{3} & 0 \\ 0 & 0 & 0 \end{pmatrix} \quad \text{has spectrum } (\sqrt{2}, -\sqrt{2}, 0) \implies \|A-B\|_\op = \sqrt{2}.
+\end{align*}
+Thus $\frac{4\|A\|_\op\|B\|_\op}{\|A+B\|_\op^2 + \|A-B\|_\op^2} = \frac{4}{1 + 2} = \frac{4}{3} > \frac{5}{4}$, completing the proof.
+\end{proof}
+
+\begin{remark}[Equality Condition of~\eqref{eq:frob-sandwich}]
+The non-commuting parallelogram $(A, B)$ saturates every inequality of Theorem~\ref{thm:trace-ptolemy}(1) simultaneously: its diagonals have minimal Frobenius distortion $\|A\|_F^2 = \|B\|_F^2 = \frac{3}{2}$, its sides have maximal Frobenius distortion $\|A\pm B\|_F^2 = 2\|A\pm B\|_\op^2$, and it satisfies the Frobenius parallelogram law $\|A+B\|_F^2 + \|A-B\|_F^2 = 2 + 4 = 2(\frac{3}{2} + \frac{3}{2})$. Such a configuration is geometrically impossible inside the regular-hexagon plane $(\R^3_0, \|\cdot\|_\infty)$.
+\end{remark}
+
+\section{Pure Sine-Ptolemy Inequality and Exact Bures--Wasserstein Ptolemaic Constants}\label{sec:bw-ptolemy}
+
+We next determine the sharp Ptolemaic constant of $d_\BW$ on all projective state manifolds $\F P^{d-1}$, all mixed qubit Bloch balls $\Dens_2(\F)$, every sphere $S^n$, and all orthogonal-support mixed pairs in $\Dens_d(\C)$. Remarkably, the sharp ceiling $1 + \frac{1}{\sqrt{2}}$ does not even require the triangle inequality: it is a pure algebraic consequence of Ptolemy's inequality for the sine transform $g(t) := t\sqrt{1 - t^2/4}$.
+
+\begin{theorem}[Pure Sine-Ptolemy Inequality \& Sharp Bures--Wasserstein Constants]\label{thm:sine-ptolemy}
+\leavevmode
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2em]
+\item \emph{(Triangle-Inequality-Free Sine-Ptolemy Lemma.)} Let $g(t) := t\sqrt{1 - \frac{t^2}{4}}$ on $[0, \sqrt{2}]$. For any six real numbers $x, y, a, b, c, e \in [0, \sqrt{2}]$ satisfying
+\begin{equation}\label{eq:sine-pt-hyp}
+g(x)\,g(y) \le g(a)\,g(b) + g(c)\,g(e),
+\end{equation}
+one has
+\begin{equation}\label{eq:sine-pt-conc}
+x y \le \left(1 + \frac{1}{\sqrt{2}}\right)(a b + c e).
+\end{equation}
+\item \emph{(Exact Bures--Wasserstein Ptolemaic Constants.)} For every $d \ge 2$, $\F \in \{\R, \C, \HH\}$, and $1 \le n \le \infty$,
+\[
+\Pi(\F P^{d-1}, d_\BW) = \Pi(\Dens_2(\F), d_\BW) = \Pi(S^n, 2\sin(\theta/4)) = 1 + \frac{1}{\sqrt{2}}.
+\]
+\item \emph{(Orthogonal-Support Mixed States in All Dimensions.)} For every $d \ge 2$ and any four mixed states $\rho_0,\rho_1,\rho_2,\rho_3 \in \Dens_d(\C)$ whose diagonal pairs have orthogonal supports ($\rho_0\rho_1 = 0$ and $\rho_2\rho_3 = 0$),
+\[
+\frac{d_\BW(\rho_0,\rho_1)\,d_\BW(\rho_2,\rho_3)}{d_\BW(\rho_0,\rho_2)\,d_\BW(\rho_1,\rho_3) + d_\BW(\rho_0,\rho_3)\,d_\BW(\rho_1,\rho_2)} \le 1 + \frac{1}{\sqrt{2}}.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Proof of \textup{(1)}.} Set $u := x^2$, $v := y^2$, $A := a^2$, $B := b^2$, $C := c^2$, $E := e^2 \in [0, 2]$, and define $\psi(z) := z(1 - \frac{z}{4}) = g(\sqrt{z})^2$ on $[0, 2]$. Let $P := xy = \sqrt{uv} \in [0, 2]$, $Q_1 := ab = \sqrt{AB} \in [0, 2]$, $Q_2 := ce = \sqrt{CE} \in [0, 2]$, and $S := Q_1 + Q_2 = ab + ce \in [0, 4]$. We execute four elementary steps:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{Step 1 (Lower bound on LHS).} Since $u, v \in [0, 2]$, we have $(2-u)(2-v) \ge 0 \iff u + v \le 2 + \frac{uv}{2} = 2 + \frac{P^2}{2}$ (Lean~4 Theorem~31). Therefore
+\[
+\psi(u)\psi(v) = P^2\!\left(1 - \frac{u+v}{4} + \frac{P^2}{16}\right) \ge P^2\!\left(1 - \frac{1}{2} - \frac{P^2}{8} + \frac{P^2}{16}\right) = P^2\!\left(\frac{1}{2} - \frac{P^2}{16}\right).
+\]
+\item \emph{Step 2 (Upper bound on each RHS term).} By AM--GM, $A + B \ge 2\sqrt{AB} = 2Q_1$ (Lean~4 Theorem~32), so
+\[
+\psi(A)\psi(B) = Q_1^2\!\left(1 - \frac{A+B}{4} + \frac{Q_1^2}{16}\right) \le Q_1^2\!\left(1 - \frac{Q_1}{2} + \frac{Q_1^2}{16}\right) = Q_1^2\!\left(1 - \frac{Q_1}{4}\right)^2 = \psi(Q_1)^2,
+\]
+and likewise $\sqrt{\psi(C)\psi(E)} \le \psi(Q_2)$.
+\item \emph{Step 3 (Concavity of $\psi$).} Since $2(Q_1^2 + Q_2^2) - (Q_1+Q_2)^2 = (Q_1-Q_2)^2 \ge 0$ (Lean~4 Theorem~33), we have $\psi(Q_1) + \psi(Q_2) = S - \frac{Q_1^2 + Q_2^2}{4} \le S - \frac{S^2}{8}$.
+\end{itemize}
+Combining Steps~1--3 with~\eqref{eq:sine-pt-hyp} yields the two-variable inequality
+\begin{equation}\label{eq:ps-two-var}
+P\sqrt{\frac{1}{2} - \frac{P^2}{16}} \le S - \frac{S^2}{8}.
+\end{equation}
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{Step 4 (Exact $\Q(\sqrt{2})[P]$ polynomial factorization).} Let $\alpha := 2 - \sqrt{2} = (1 + \frac{1}{\sqrt{2}})^{-1}$. If $S \ge \alpha P$ we are done. Suppose for contradiction that $S < \alpha P \le 2\alpha < 4$. Since $S \mapsto S - \frac{S^2}{8}$ is strictly increasing on $[0, 4]$, \eqref{eq:ps-two-var} implies $P\sqrt{\frac{1}{2} - \frac{P^2}{16}} < \alpha P - \frac{\alpha^2 P^2}{8}$, hence (for $P > 0$) $\sqrt{\frac{1}{2} - \frac{P^2}{16}} < \alpha - \frac{\alpha^2}{8}P$. Because $\alpha - \frac{\alpha^2}{8}P \ge \alpha - \frac{\alpha^2}{4} = \frac{1}{2} > 0$, squaring both sides contradicts the exact $\Q(\sqrt{2})[P]$ identity (Lean~4 Theorems~34--35, \texttt{C11}):
+\begin{equation}\label{eq:qsqrt2-factor}
+\left(\frac{1}{2} - \frac{P^2}{16}\right) - \left(\alpha - \frac{\alpha^2}{8}P\right)^2
+= (2 - P)\left[\left(2\sqrt{2} - \frac{11}{4}\right) + \frac{3(3 - 2\sqrt{2})}{8}\,P\right] \ge 0 \qquad (\forall\, P \in [0, 2]),
+\end{equation}
+where $2\sqrt{2} - \frac{11}{4} > 0 \iff 128 > 121$ and $3 - 2\sqrt{2} > 0 \iff 9 > 8$. Hence $S \ge \alpha P$, proving~\eqref{eq:sine-pt-conc}.
+\end{itemize}
+
+\emph{Proof of \textup{(2)}.} On $\F P^{d-1}$, the sine transform~\eqref{eq:bw-dsin-link} satisfies $g(d_\BW(|\psi\rangle,|\phi\rangle)) = \sqrt{1 - |\langle\psi|\phi\rangle|^2} = \frac{1}{\sqrt{2}}\||\psi\rangle\langle\psi| - |\phi\rangle\langle\phi|\|_F$, which is Euclidean and hence Ptolemaic ($\Pi=1$). On $S^n$ (and $\Dens_2(\F) \cong S^{\beta+1}_+$ via~\eqref{eq:bloch-s3-isom}), $g(2\sin(\theta/4)) = \sin(\theta/2) = \frac{1}{2}\|x - y\|_2$ is likewise Euclidean and Ptolemaic. Part~\textup{(1)} therefore implies $\Pi \le 1 + \frac{1}{\sqrt{2}}$ in all cases. Conversely, every space listed contains the four equispaced $\R P^1$ rays $u_k = (\cos\frac{k\pi}{4}, \sin\frac{k\pi}{4})$ ($k=0,1,2,3$), whose diagonal distances are $d_\BW(u_0,u_2) = d_\BW(u_1,u_3) = \sqrt{2}$ and side distances are $\sqrt{2 - \sqrt{2}}$, attaining $\frac{2}{2(2-\sqrt{2})} = 1 + \frac{1}{\sqrt{2}}$.
+
+\emph{Proof of \textup{(3)}.} Let $P_0, P_1$ (resp.\ $P_2, P_3$) be the orthogonal support projectors of $\rho_0,\rho_1$ (resp.\ $\rho_2,\rho_3$), so $P_0 + P_1 \preceq I_d$, $P_2 + P_3 \preceq I_d$, and $d_\BW(\rho_0,\rho_1) = d_\BW(\rho_2,\rho_3) = \sqrt{2}$. By data processing of Uhlmann fidelity under projective measurement $\{P_2, I-P_2\}$, $F(\rho_0,\rho_2)^2 = F(P_2\rho_0 P_2, \rho_2)^2 \le \tr(P_2\rho_0)\tr(\rho_2) = \tr(P_2\rho_0)$, and similarly for all four cross-pairs. Setting $a := F(\rho_0,\rho_2)$, $b := F(\rho_1,\rho_3)$, $c := F(\rho_0,\rho_3)$, $e := F(\rho_1,\rho_2) \in [0,1]$, we obtain
+\[
+a^2 + c^2 \le \tr((P_2+P_3)\rho_0) \le 1, \quad b^2 + e^2 \le 1, \quad a^2 + e^2 \le 1, \quad b^2 + c^2 \le 1.
+\]
+Let $M := \max(a, b) \in [0,1]$. Then $a, b \le M$ and $c, e \le S := \sqrt{1 - M^2}$, whence $(M+S)^2 = 2 - (M-S)^2 \le 2$ (Lean~4 Theorem~36, \texttt{C12}) gives
+\[
+\sqrt{(1-a)(1-b)} + \sqrt{(1-c)(1-e)} \ge (1 - M) + (1 - S) = 2 - (M + S) \ge 2 - \sqrt{2}.
+\]
+Consequently, $\frac{d_\BW(\rho_0,\rho_1)d_\BW(\rho_2,\rho_3)}{d_\BW(\rho_0,\rho_2)d_\BW(\rho_1,\rho_3) + d_\BW(\rho_0,\rho_3)d_\BW(\rho_1,\rho_2)} = \frac{1}{\sqrt{(1-a)(1-b)} + \sqrt{(1-c)(1-e)}} \le \frac{1}{2-\sqrt{2}} = 1 + \frac{1}{\sqrt{2}}$.
+\end{proof}
+
+\section{Ancilla Tangent-Cone Collapse of the Sine-Fidelity Metric}\label{sec:dsin-collapse}
+
+Why does Theorem~\ref{thm:sine-ptolemy}(1) close $\Pi(\Dens_2, d_\BW) = \Pi(\C P^{d-1}, d_\BW) = 1 + \frac{1}{\sqrt{2}}$ immediately, yet fail to lift directly to mixed states in $\Dens_d$ ($d \ge 3$)? The obstruction is a sharp structural phase transition of the sine-fidelity metric $\dsin(\rho,\sigma) = \sqrt{1 - F(\rho,\sigma)^2}$ itself.
+
+\begin{theorem}[Ancilla Tangent-Cone Embedding \& Phase Collapse of $\dsin$]\label{thm:dsin-collapse}
+\leavevmode
+\begin{enumerate}[label=\textup{(\arabic*)},leftmargin=2em]
+\item \emph{(Exact Tangent-Cone Isometric Embedding.)} For every $d \ge 3$, every pair $\rho, \sigma \in \Dens_{d-1}(\F)$, and $t \in (0, 1]$, define the block-diagonal ancilla embeddings $\iota_t(\rho) := (1-t)|0\rangle\langle 0| \oplus t\rho \in \Dens_d(\F)$. Then
+\begin{equation}\label{eq:ancilla-limit}
+\begin{aligned}
+\dsin\big(\iota_t(\rho), \iota_t(\sigma)\big)^2 &= t\, d_\BW(\rho,\sigma)^2\!\left(1 - \frac{t}{4}d_\BW(\rho,\sigma)^2\right), \\
+\lim_{t \to 0^+} \frac{\dsin(\iota_t(\rho), \iota_t(\sigma))}{\sqrt{t}} &= d_\BW(\rho,\sigma).
+\end{aligned}
+\end{equation}
+\item \emph{(Discontinuous Ptolemaic Jump.)} Whereas $(\C P^{d-1}, \dsin)$, $(\Delta_{d-1}, \dsin)$, and $(\Dens_2(\F), \dsin)$ are strictly Euclidean ($\Pi = 1$, $p_* = 2$), for every $d \ge 3$:
+\[
+\Pi(\Dens_d(\F), \dsin) \ge \Pi(\Dens_{d-1}(\F), d_\BW) \ge 1 + \frac{1}{\sqrt{2}}.
+\]
+Explicitly, at $t = \frac{1}{100}$ the four rank-$2$ qutrit states $\iota_t(|u_k\rangle\langle u_k|) \in \Dens_3(\R)$ ($u_k = (\cos\frac{k\pi}{4}, \sin\frac{k\pi}{4})$) certify $\Pi(\Dens_3(\R), \dsin) > \frac{17}{10}$ in exact rational arithmetic.
+\item \emph{(Mixed-State Snowflaking Collapse of $\dsin$.)} The Schoenberg snowflaking exponent of $\dsin$ drops discontinuously from $2$ on $\Dens_2(\F)$ to:
+\begin{align*}
+p_*(\Dens_3(\C), \dsin) &\le 1, & p_*(\Dens_d(\C), \dsin) &= 0 \quad (\forall\, d \ge 4), \\
+p_*(\Dens_4(\R), \dsin) &\le \frac{1}{2}, & p_*(\Dens_d(\R), \dsin) &= 0 \quad (\forall\, d \ge 5).
+\end{align*}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Proof of \textup{(1)}.} Because $\iota_t(\rho)$ and $\iota_t(\sigma)$ are block-diagonal on $\F \oplus \F^{d-1}$, Uhlmann fidelity is additive across blocks: $F(\iota_t(\rho), \iota_t(\sigma)) = (1 - t) + t F(\rho,\sigma) = 1 - \frac{t}{2}d_\BW(\rho,\sigma)^2$. Substituting into $\dsin^2 = 1 - F^2$ yields the exact identity (Lean~4 Theorem~37)
+\[
+1 - \left(1 - \frac{t}{2}D^2\right)^2 = t D^2 - \frac{t^2}{4}D^4 = t D^2\!\left(1 - \frac{t}{4}D^2\right), \qquad D := d_\BW(\rho,\sigma),
+\]
+and dividing by $t$ and sending $t \to 0^+$ proves~\eqref{eq:ancilla-limit}.
+
+\emph{Proof of \textup{(2)} and \textup{(3)}.} On $\C P^{d-1}$, $\dsin = \frac{1}{\sqrt{2}}\|\rho-\sigma\|_F$; on $\Delta_{d-1}$, $\dsin(p,q) = \sqrt{1 - \langle\sqrt{p},\sqrt{q}\rangle^2} = \frac{1}{\sqrt{2}}\||\sqrt{p}\rangle\langle\sqrt{p}| - |\sqrt{q}\rangle\langle\sqrt{q}|\|_F$; on $\Dens_2(\F) \cong S^{\beta+1}_+$, $\dsin(\rho_u,\rho_v) = \sin(\theta/2) = \frac{1}{2}\|\tilde{u}-\tilde{v}\|_2$. All three are strictly Euclidean ($p_*=2$, $\Pi=1$).
+
+For $d \ge 3$, both $\Pi$ and the negative-type inequalities $\sum_{i,j} c_i c_j d(x_i,x_j)^p \le 0$ are invariant under positive rescaling of the metric and closed under pointwise limits on finite point sets. By~\eqref{eq:ancilla-limit}, any finite metric configuration in $(\Dens_{d-1}(\F), d_\BW)$ arises as the $t \to 0^+$ limit of rescaled configurations in $(\Dens_d(\F), \dsin)$. Consequently,
+\[
+\Pi(\Dens_d(\F), \dsin) \ge \Pi(\Dens_{d-1}(\F), d_\BW), \qquad
+p_*(\Dens_d(\F), \dsin) \le p_*(\Dens_{d-1}(\F), d_\BW).
+\]
+Substituting Theorem~\ref{thm:sine-ptolemy}(2) gives $\Pi(\Dens_d(\F), \dsin) \ge 1 + \frac{1}{\sqrt{2}}$ for all $d \ge 3$ (and at $t=\frac{1}{100}$, $10000^2 > 2\cdot 7071^2$ certifies $\Pi(\Dens_3(\R), \dsin) > \frac{17}{10}$, Lean~4 Theorem~38, \texttt{C13}, Figure~\ref{fig:ptolemy-dsin}(b)). Substituting Theorem~\ref{thm:phase-transition} yields $p_*(\Dens_3(\C), \dsin) \le p_*(\Dens_2(\C), d_\BW) = 1$, $p_*(\Dens_d(\C), \dsin) \le p_*(\C P^{d-2}, d_\BW) = 0$ for all $d \ge 4$, $p_*(\Dens_4(\R), \dsin) \le p_*(\R P^2, d_\BW) = \frac{1}{2}$, and $p_*(\Dens_d(\R), \dsin) \le p_*(\R P^{d-2}, d_\BW) = 0$ for all $d \ge 5$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{fig3_ptolemy_hierarchy_and_dsin_collapse.png}
+\caption{\textbf{(a)} Complete exact Ptolemaic constant hierarchy across quantum and classical state spaces (Theorems~\ref{thm:trace-ptolemy} and~\ref{thm:sine-ptolemy}), highlighting the strict parallelogram separation $\Pi_\sym(\Delta_2, d_1) = \frac{5}{4} < \frac{4}{3} = \Pi_\sym(\Dens_3, d_1)$. \textbf{(b)} Discontinuous ancilla tangent-cone jump of the sine-fidelity metric $\dsin$ in $\Dens_3(\R)$ (Theorem~\ref{thm:dsin-collapse}): as $t \to 0^+$, $\Pi_{\mathrm{ancilla}}(t)$ approaches $1 + \frac{1}{\sqrt{2}}$, jumping from the exact Euclidean value $\Pi = 1$ on $\Dens_2$, $\C P^{d-1}$, and $\Delta_{d-1}$.}
+\label{fig:ptolemy-dsin}
+\end{figure}
+
+\section{Verification Architecture, Scope Boundary, and Open Problems}\label{sec:verification}
+
+Every finite algebraic, polynomial, combinatorial, and integer-power step in Theorems~\ref{thm:euler-schoenberg}--\ref{thm:dsin-collapse} is independently certified by a three-tier reproducible artifact suite in the companion MIT repository \texttt{lluiseriksson/\allowbreak quantum-snowflaking-ptolemy-exact}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+\item \textbf{Constructive Zero-Import Lean~4.36.0 Formalization}\\
+File: \nolinkurl{src/lean/QuantumSnowflakingPtolemy.lean}. Contains $38/38$ standalone \texttt{Init}-only theorems compiled under \texttt{lean} with \texttt{-DwarningAsError=true}, zero \texttt{sorryAx}, zero \texttt{Classical.choice}, and zero \texttt{native\_decide} (\texttt{Lean.ofReduceBool}). These certify Euler--Schoenberg factor positivity (Theorems~1--4), $S^3$ Chebyshev--Gegenbauer gaps (Theorems~5--8), the $\C P^2$ $\sqrt{x}$-difference numerator (Theorems~9--10), the $\R P^2$ triple cancellation, Ramanujan $+420$ cubic identity, $2\cdot 5632^4 > 16\cdot 3315^4$, Wallis step, $s$-factor factorization, degree-$8$ shifted positive polynomial, and critical/supercritical sign combinations (Theorems~11--22), the $\Msa(\C)$ Frobenius distortion sandwich and $\Pi \le \frac{4}{3}$ deduction, the classical $\Pi_\sym \le \frac{5}{4}$ Cauchy--Schwarz proof and denominator-$15$ witness, and the non-commuting $\frac{4}{3}$ quantum witness (Theorems~23--30), all four steps of the Pure Sine-Ptolemy Lemma and the orthogonal-support Pythagorean bound (Theorems~31--36), and the ancilla rescaling identity and exact $> \frac{17}{10}$ witness (Theorems~37--38).
+\item \textbf{AST-Pure Zero-Float Exact-$\Q$ Certificates}\\
+File: \nolinkurl{src/python/verify_zero_float.py}. Emits $14/14$ canonical SHA-256 JSON certificates (\texttt{C01--C14} plus \texttt{MANIFEST.json}) using only exact Python integers and \texttt{fractions.Fraction}; self-audit \texttt{C14} verifies zero float literals, zero float calls, zero division operators, zero power operators, and zero \texttt{limit\_denominator} calls.
+\item \textbf{Adversarial Test Suite}\\
+File: \nolinkurl{src/tests/test_adversarial.py}. Runs $29/29$ \texttt{pytest -W error} checks verifying certificate manifest SHA-256 integrity, AST purity, $40$-digit \texttt{mpmath} convergence of the Euler--Schoenberg series, random mixed Bloch-ball negative type and $S^3$ isometry, closed-form $S^3$ modes against quadrature, explicit positive Jacobi/Chebyshev modes on $\C P^2$, $\R P^2$, and $\R P^3$, random qutrit trace-distance Ptolemaic bounds, quantum-vs-classical parallelogram separation, random $\C P^3$/$S^3$ Bures--Wasserstein Ptolemaic bounds, and ancilla $\dsin$ convergence toward $1 + \frac{1}{\sqrt{2}}$.
+\end{enumerate}
+
+\emph{Scope boundary.} Infinite-dimensional analytic steps---the Euler ODE and Abel boundary convergence, Bochner--Schoenberg--Gangolli spherical harmonic characterizations, Rodrigues/Gamma evaluations, self-adjoint Jacobi operator Green identities, and the Riemann--Lebesgue lemma---are proved in full in Sections~\ref{sec:euler-schoenberg}--\ref{sec:dsin-collapse}; the Lean~4.36.0 kernel certifies all finite algebraic, polynomial, and integer-power cores (AIRR verification level~\texttt{L2}).
+
+We conclude with two sharp open problems highlighted by our results.
+
+\begin{openproblem}[Full Mixed-State Bures--Wasserstein Ptolemaic Constant in $d \ge 3$]\label{op:mixed-bw}
+Theorem~\ref{thm:sine-ptolemy} proves $\Pi(\F P^{d-1}, d_\BW) = \Pi(\Dens_2(\F), d_\BW) = 1 + \frac{1}{\sqrt{2}}$ and extends the same ceiling to all orthogonal-support diagonal pairs in $\Dens_d(\C)$, while Theorem~\ref{thm:dsin-collapse} explains why the Euclidean $\dsin$ bridge breaks on mixed states in $d \ge 3$. Does $\Pi(\Dens_d(\C), d_\BW) = 1 + \frac{1}{\sqrt{2}}$ nevertheless hold for arbitrary non-orthogonal mixed states in all $d \ge 3$?
+\end{openproblem}
+
+\begin{openproblem}[Exact Intermediate Snowflaking Exponents of $\dsin$]\label{op:dsin-interm}
+Theorem~\ref{thm:dsin-collapse}(3) proves $p_*(\Dens_2(\C), \dsin) = 2$, $p_*(\Dens_3(\C), \dsin) \le 1$, and $p_*(\Dens_d(\C), \dsin) = 0$ for all $d \ge 4$ (and similarly $p_*(\Dens_4(\R), \dsin) \le \frac{1}{2}$, $p_*(\Dens_d(\R), \dsin) = 0$ for $d \ge 5$). What are the exact values of $p_*(\Dens_3(\C), \dsin) \in [0, 1]$ and $p_*(\Dens_4(\R), \dsin) \in [0, \frac{1}{2}]$?
+\end{openproblem}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

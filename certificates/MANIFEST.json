@@ -1,0 +1,90 @@
+{
+  "all_verified": true,
+  "certificates": [
+    {
+      "file": "C01.json",
+      "id": "C01",
+      "sha256": "d1d54df18635ed487d77c2e8f5725743b9f970a6904b7531a70d33350d65ffb3",
+      "theorem": "Theorem 1(a)-(b): Euler-Schoenberg sphere negative-type positivity (alpha = 1/4)"
+    },
+    {
+      "file": "C02.json",
+      "id": "C02",
+      "sha256": "ff0edbd1d0bd338766b0f1add378c9da84986eacbbc620d1a6f9fa23e4919f62",
+      "theorem": "Theorem 1(c): S^3 Chebyshev-Gegenbauer closed-form negative modes"
+    },
+    {
+      "file": "C03.json",
+      "id": "C03",
+      "sha256": "1e3064164cdc1d5cc7304f40e192bf1ecd757986349bfe24e1f3200db53c5444",
+      "theorem": "Theorem 2(1): Exact CP^2 Jacobi-to-Legendre reduction & rational sqrt(x) mode formula"
+    },
+    {
+      "file": "C04.json",
+      "id": "C04",
+      "sha256": "4949a50a09760ca651a4b46dfa45e993cdcac4c4a75246c73296eb2e4d049562",
+      "theorem": "Theorem 2(2): RP^2 Legendre equivalence and exact triple-cancellation IBP boundary"
+    },
+    {
+      "file": "C05.json",
+      "id": "C05",
+      "sha256": "b343db87824bd0a8273ddc0560fd4c332c678d37afea328d3b38a96ce097f2a1",
+      "theorem": "Theorem 2(2): RP^2 Ramanujan +420 induction and exact A_2/B_2 > 2 certification"
+    },
+    {
+      "file": "C06.json",
+      "id": "C06",
+      "sha256": "c9fa1a2af9e5b828aa08b605bfc13164137af5cb72834aa14429fa0cf111d8d4",
+      "theorem": "Theorem 2(2): All-k RP^2 Cauchy-Schwarz remainder < (1/3) B_k(s) for all k>=1, s in [1/4, 1)"
+    },
+    {
+      "file": "C07.json",
+      "id": "C07",
+      "sha256": "035f87db1cbd506b5bbf92644cf90f7be7705c903e1bd7318f1c6e271eef77b8",
+      "theorem": "Theorem 2(3): Exact RP^3 Jacobi-to-Chebyshev U_{2k} polynomial identity"
+    },
+    {
+      "file": "C08.json",
+      "id": "C08",
+      "sha256": "9cb62053b975d314d53167dfd6095227bf7b2115220dc5527402cbfe41a4bffe",
+      "theorem": "Theorem 3(1): Exact Frobenius distortion [3/2, 2] on M_3^{sa,0}(C) => Pi(D_3, d_1) = 4/3"
+    },
+    {
+      "file": "C09.json",
+      "id": "C09",
+      "sha256": "fd20cd8e06d32f23335fc8af6d594748585feefdc162bee3bc3acc2ec54a56b2",
+      "theorem": "Theorem 3(2a): Exact classical parallelogram constant Pi_sym(Delta_2, d_1) = 5/4"
+    },
+    {
+      "file": "C10.json",
+      "id": "C10",
+      "sha256": "78731029e71f50340f26ce34dea558801d42a7be8c14cb3fd04126e27231f9ea",
+      "theorem": "Theorem 3(2b): Exact non-commuting quantum parallelogram in D_3(R) achieving Pi_sym = 4/3 > 5/4"
+    },
+    {
+      "file": "C11.json",
+      "id": "C11",
+      "sha256": "e625d2899b1f4b178d66fa474263cb58833568e45165132fd372a04c91e21679",
+      "theorem": "Theorem 4(1)-(2): Pure Sine-Ptolemy Lemma exact Q(sqrt(2))[P] factorization (Pi = 1 + 1/sqrt(2))"
+    },
+    {
+      "file": "C12.json",
+      "id": "C12",
+      "sha256": "064a06ec1fe8e5d161f77cbd1fbc361afb49ffb3000100c60bb46e9ac9123477",
+      "theorem": "Theorem 4(3): Orthogonal-support mixed-state Bures-Wasserstein Ptolemy <= 1 + 1/sqrt(2) in all D_d"
+    },
+    {
+      "file": "C13.json",
+      "id": "C13",
+      "sha256": "d2cbc43024adb2d3a6de04137217d5292a9049a7f1e850042df065dcd9abd948",
+      "theorem": "Theorem 5: Exact rational certification Pi(D_3(R), d_sin) > 17/10 (limit 1 + 1/sqrt(2))"
+    },
+    {
+      "file": "C14.json",
+      "id": "C14",
+      "sha256": "4e9dde00aa1346ac6776c6896a7cef05b508fb43803f8cde64bfa1ecd92cec82",
+      "theorem": "AST Purity Self-Audit"
+    }
+  ],
+  "total": 14
+}

@@ -1,0 +1,10 @@
+{
+  "checked_k_range": [
+    1,
+    10
+  ],
+  "id": "C07",
+  "identity": "P_k^{(1/2,-1/2)}(2u^2 - 1) = (C(2k,k)/4^k) * U_{2k}(u)",
+  "theorem": "Theorem 2(3): Exact RP^3 Jacobi-to-Chebyshev U_{2k} polynomial identity",
+  "verified": true
+}

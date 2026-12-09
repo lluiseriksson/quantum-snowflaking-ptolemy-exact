@@ -1,0 +1,33 @@
+{
+  "core_identity": "2 - (M + S)^2 = (M - S)^2 >= 0 (for M^2 + S^2 = 1)",
+  "id": "C12",
+  "pythagorean_samples": [
+    {
+      "M": "3/5",
+      "S": "4/5",
+      "gap": "1/25"
+    },
+    {
+      "M": "5/13",
+      "S": "12/13",
+      "gap": "49/169"
+    },
+    {
+      "M": "15/17",
+      "S": "8/17",
+      "gap": "49/289"
+    },
+    {
+      "M": "21/29",
+      "S": "20/29",
+      "gap": "1/841"
+    },
+    {
+      "M": "33/65",
+      "S": "56/65",
+      "gap": "529/4225"
+    }
+  ],
+  "theorem": "Theorem 4(3): Orthogonal-support mixed-state Bures-Wasserstein Ptolemy <= 1 + 1/sqrt(2) in all D_d",
+  "verified": true
+}

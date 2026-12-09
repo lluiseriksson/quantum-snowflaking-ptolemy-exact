@@ -1,0 +1,10 @@
+{
+  "boundary_formula": "-bdy(k, s) = (-1)^k * s / ((2k-1)(2k+2)) * C(2k,k)/4^k",
+  "checked_k_range": [
+    1,
+    9
+  ],
+  "id": "C04",
+  "theorem": "Theorem 2(2): RP^2 Legendre equivalence and exact triple-cancellation IBP boundary",
+  "verified": true
+}

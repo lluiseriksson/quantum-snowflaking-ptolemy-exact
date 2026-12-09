@@ -1,0 +1,10 @@
+{
+  "id": "C11",
+  "identity": "(1/2 - P^2/16) - (alpha - alpha^2*P/8)^2 = (2-P)*[(2*sqrt(2) - 11/4) + (3/8)*(3 - 2*sqrt(2))*P]",
+  "positivity_certificates": {
+    "128_gt_121": true,
+    "9_gt_8": true
+  },
+  "theorem": "Theorem 4(1)-(2): Pure Sine-Ptolemy Lemma exact Q(sqrt(2))[P] factorization (Pi = 1 + 1/sqrt(2))",
+  "verified": true
+}

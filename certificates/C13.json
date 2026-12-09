@@ -1,0 +1,11 @@
+{
+  "certified_ratio_lower_bound": "9950000000/5849420959",
+  "dsin_adj_sq_upper_bound": "5849420959/1000000000000",
+  "dsin_diag_sq": "199/10000",
+  "exceeds_17_over_10": true,
+  "f_adj_lower_bound": "997071/1000000",
+  "id": "C13",
+  "t": "1/100",
+  "theorem": "Theorem 5: Exact rational certification Pi(D_3(R), d_sin) > 17/10 (limit 1 + 1/sqrt(2))",
+  "verified": true
+}
